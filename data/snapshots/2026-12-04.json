@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "collectedAt": "2026-12-04T14:57:25.911Z",
+  "source": {
+    "url": "https://github.com/trending?since=daily",
+    "since": "daily",
+    "parserVersion": "trending-html-2"
+  },
+  "origin": "live",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "totalStars": 339113,
+      "forks": 28619,
+      "starsToday": 743
+    },
+    {
+      "rank": 2,
+      "fullName": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "totalStars": 90909,
+      "forks": 39478,
+      "starsToday": 47
+    },
+    {
+      "rank": 3,
+      "fullName": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "totalStars": 16844,
+      "forks": 1156,
+      "starsToday": 222
+    },
+    {
+      "rank": 4,
+      "fullName": "andrewyng/openworker",
+      "owner": "andrewyng",
+      "name": "openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": null,
+      "language": "Python",
+      "totalStars": 20235,
+      "forks": 2910,
+      "starsToday": 291
+    },
+    {
+      "rank": 5,
+      "fullName": "Universidade-Livre/ciencia-da-computacao",
+      "owner": "Universidade-Livre",
+      "name": "ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": null,
+      "totalStars": 21233,
+      "forks": 1710,
+      "starsToday": 58
+    },
+    {
+      "rank": 6,
+      "fullName": "ravindu644/Droidspaces-OSS",
+      "owner": "ravindu644",
+      "name": "Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "totalStars": 2941,
+      "forks": 316,
+      "starsToday": 134
+    },
+    {
+      "rank": 7,
+      "fullName": "Infisical/infisical",
+      "owner": "Infisical",
+      "name": "infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "totalStars": 31156,
+      "forks": 2525,
+      "starsToday": 102
+    },
+    {
+      "rank": 8,
+      "fullName": "cursor/plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "totalStars": 21546,
+      "forks": 2587,
+      "starsToday": 279
+    },
+    {
+      "rank": 9,
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "totalStars": 60486,
+      "forks": 4862,
+      "starsToday": 156
+    },
+    {
+      "rank": 10,
+      "fullName": "TauricResearch/TradingAgents",
+      "owner": "TauricResearch",
+      "name": "TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "totalStars": 124822,
+      "forks": 23856,
+      "starsToday": 212
+    }
+  ],
+  "meta": {
+    "mattpocock/skills": {
+      "fullName": "mattpocock/skills",
+      "fetchedAt": "2026-12-04T14:57:26.304Z",
+      "topics": [],
+      "license": "MIT",
+      "homepage": "https://aihero.dev/skills",
+      "archived": false,
+      "pushedAt": "2026-12-04T09:07:10Z",
+      "createdAt": "2026-02-03T11:15:53Z",
+      "defaultBranch": "main"
+    },
+    "bitcoin/bitcoin": {
+      "fullName": "bitcoin/bitcoin",
+      "fetchedAt": "2026-12-04T14:57:26.578Z",
+      "topics": [
+        "bitcoin",
+        "c-plus-plus",
+        "cryptocurrency",
+        "cryptography",
+        "p2p"
+      ],
+      "license": "MIT",
+      "homepage": "https://bitcoincore.org/en/download",
+      "archived": false,
+      "pushedAt": "2026-12-04T14:47:02Z",
+      "createdAt": "2010-12-19T15:16:43Z",
+      "defaultBranch": "master"
+    },
+    "thesysdev/openui": {
+      "fullName": "thesysdev/openui",
+      "fetchedAt": "2026-12-04T14:57:26.813Z",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "license": "MIT",
+      "homepage": "https://www.openui.com",
+      "archived": false,
+      "pushedAt": "2026-12-04T14:46:12Z",
+      "createdAt": "2024-12-02T10:40:06Z",
+      "defaultBranch": "main"
+    },
+    "andrewyng/openworker": {
+      "fullName": "andrewyng/openworker",
+      "fetchedAt": "2026-12-04T14:57:27.075Z",
+      "topics": [],
+      "license": "MIT",
+      "homepage": "http://openworker.com",
+      "archived": false,
+      "pushedAt": "2026-12-04T06:07:15Z",
+      "createdAt": "2026-07-20T01:52:32Z",
+      "defaultBranch": "main"
+    },
+    "Universidade-Livre/ciencia-da-computacao": {
+      "fullName": "Universidade-Livre/ciencia-da-computacao",
+      "fetchedAt": "2026-12-04T14:57:27.281Z",
+      "topics": [
+        "awesome-list",
+        "brasil",
+        "ciencia-da-computacao",
+        "computer-science",
+        "curriculo",
+        "cursos",
+        "hacktoberfest"
+      ],
+      "license": "MIT",
+      "homepage": null,
+      "archived": false,
+      "pushedAt": "2026-05-20T23:56:38Z",
+      "createdAt": "2021-06-27T19:16:24Z",
+      "defaultBranch": "main"
+    },
+    "ravindu644/Droidspaces-OSS": {
+      "fullName": "ravindu644/Droidspaces-OSS",
+      "fetchedAt": "2026-12-04T14:57:27.542Z",
+      "topics": [
+        "android",
+        "containerization",
+        "docker",
+        "droidspaces",
+        "kernelsu",
+        "lxc",
+        "namespaces",
+        "rooting"
+      ],
+      "license": "GPL-3.0",
+      "homepage": "https://www.droidspaces.org",
+      "archived": false,
+      "pushedAt": "2026-12-04T09:21:24Z",
+      "createdAt": "2026-02-18T13:42:14Z",
+      "defaultBranch": "main"
+    },
+    "Infisical/infisical": {
+      "fullName": "Infisical/infisical",
+      "fetchedAt": "2026-12-04T14:57:27.873Z",
+      "topics": [
+        "acme",
+        "agents",
+        "ai-agents",
+        "certificate-management",
+        "devsecops",
+        "environment-variables",
+        "kubernetes",
+        "open-source",
+        "pam",
+        "pki",
+        "postgres",
+        "private-ca",
+        "privileged-access-management",
+        "secret-management",
+        "secret-manager",
+        "secrets",
+        "secrets-management",
+        "security",
+        "security-tools",
+        "vault"
+      ],
+      "license": "Other",
+      "homepage": "https://infisical.com",
+      "archived": false,
+      "pushedAt": "2026-12-04T14:51:20Z",
+      "createdAt": "2022-08-05T13:50:00Z",
+      "defaultBranch": "main"
+    },
+    "cursor/plugins": {
+      "fullName": "cursor/plugins",
+      "fetchedAt": "2026-12-04T14:57:28.173Z",
+      "topics": [],
+      "license": null,
+      "homepage": null,
+      "archived": false,
+      "pushedAt": "2026-12-04T11:29:23Z",
+      "createdAt": "2026-01-23T01:57:42Z",
+      "defaultBranch": "main"
+    },
+    "ChromeDevTools/chrome-devtools-mcp": {
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "fetchedAt": "2026-12-04T14:57:28.448Z",
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "license": "Apache-2.0",
+      "homepage": "https://developer.chrome.com/docs/devtools/agents",
+      "archived": false,
+      "pushedAt": "2026-12-03T15:55:33Z",
+      "createdAt": "2025-09-11T10:39:55Z",
+      "defaultBranch": "main"
+    },
+    "TauricResearch/TradingAgents": {
+      "fullName": "TauricResearch/TradingAgents",
+      "fetchedAt": "2026-12-04T14:57:28.724Z",
+      "topics": [
+        "agent",
+        "finance",
+        "llm",
+        "multiagent",
+        "trading"
+      ],
+      "license": "Apache-2.0",
+      "homepage": "https://tauric.ai",
+      "archived": false,
+      "pushedAt": "2026-12-01T22:10:33Z",
+      "createdAt": "2024-12-28T03:31:08Z",
+      "defaultBranch": "main"
+    }
+  },
+  "warnings": []
+}
