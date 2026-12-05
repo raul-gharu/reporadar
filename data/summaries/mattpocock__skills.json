@@ -1,0 +1,51 @@
+{
+  "fullName": "mattpocock/skills",
+  "cacheKey": "a8a61d89451d3023615fc03d79e022ef",
+  "generatedAt": "2026-12-05T15:46:24.183Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "f7038f139299985eea6c3e18398dbafb379a0010",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Provides a collection of composable agent skills designed to integrate engineering discipline (such as requirements alignment, test-driven development, debugging, and architectural reviews) into AI coding workflows.",
+    "intendedUsers": [
+      "Software engineers using AI coding agents",
+      "Developers seeking structured workflows for agentic coding"
+    ],
+    "documentedTechnologies": [
+      "Shell",
+      "Claude Code",
+      "Codex",
+      "GitHub Copilot",
+      "Gemini CLI",
+      "VS Code",
+      "HTML"
+    ],
+    "learningOpportunities": [
+      "Structuring AI agent prompts and skills into modular, user-invoked and model-invoked actions",
+      "Improving agent alignment using structured questioning techniques (grilling sessions)",
+      "Enforcing software design principles like Domain-Driven Design glossaries and TDD loops within AI-assisted coding",
+      "Configuring plugin-based skills across multiple AI agent environments (Claude Code, GitHub Copilot, Codex, Gemini CLI)"
+    ],
+    "smallExperiment": {
+      "title": "Inspect repository skills structure",
+      "steps": [
+        "Clone the repository locally using git clone https://github.com/mattpocock/skills.",
+        "Browse the skills/engineering and skills/productivity directories to examine the markdown definitions (e.g. SKILL.md).",
+        "Read skills/engineering/tdd/SKILL.md and skills/productivity/grill-me/SKILL.md to understand how prompts guide agent behaviour."
+      ]
+    },
+    "caveats": [
+      "The README excerpt cuts off mid-sentence under the prototype skill description, leaving model-invoked skills partially documented.",
+      "Specific setup commands and configurations vary across different agent platforms.",
+      "The repository relies on agent-specific plugin managers or npx tools to load and run skills."
+    ],
+    "sources": [
+      {
+        "label": "mattpocock/skills GitHub Repository",
+        "url": "https://github.com/mattpocock/skills"
+      }
+    ]
+  },
+  "validationNotes": []
+}
