@@ -1,0 +1,56 @@
+{
+  "fullName": "Niko1221/Strata",
+  "cacheKey": "d43633527da2ba66b54bf28798a27adb",
+  "generatedAt": "2026-12-07T19:54:47.711Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "c4b8cf77b7048c6613fa819a83ba19b9ec749d90",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Strata is an inference engine and desktop/terminal application that enables users to run large AI models locally across consumer hardware (Windows, Linux, macOS) supporting Intel, AMD, NVIDIA, and Apple Silicon chips.",
+    "intendedUsers": [
+      "Developers seeking to integrate local AI models with coding tools via OpenAI- or Anthropic-compatible APIs",
+      "Users wanting to chat, code, and work with images locally using their own consumer hardware without creating an account"
+    ],
+    "documentedTechnologies": [
+      "C++",
+      "Docker",
+      "PowerShell",
+      "GGUF",
+      "NVIDIA GeForce RTX",
+      "Intel Arc"
+    ],
+    "learningOpportunities": [
+      "Structuring local model distribution packs and hardware-dependent engine downloads",
+      "Exposing local inference endpoints via OpenAI- and Anthropic-compatible APIs to connect to developer tooling",
+      "Designing cross-platform installation workflows across Linux, Windows, and macOS for AI runtimes"
+    ],
+    "smallExperiment": {
+      "title": "Inspect repository documentation and build instructions",
+      "steps": [
+        "Navigate to the repository at https://github.com/Niko1221/Strata",
+        "Read README.md at https://github.com/Niko1221/Strata/blob/main/README.md to review supported model formats and hardware tiers",
+        "Inspect the repository file tree to locate C++ source files, model configuration guides, and source build documentation (such as docs/SOURCE_INSTALL.md)"
+      ]
+    },
+    "caveats": [
+      "Hardware compatibility varies significantly across GPU families; some setups (like AMD RX 6000 series) are explicitly labelled experimental.",
+      "The README does not provide detailed C++ architecture or source build instructions directly; they are deferred to external doc files."
+    ],
+    "sources": [
+      {
+        "label": "Repository Overview",
+        "url": "https://github.com/Niko1221/Strata"
+      },
+      {
+        "label": "README.md",
+        "url": "https://github.com/Niko1221/Strata/blob/main/README.md"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"Shell (sh, curl)\" from technologies: not found in README or metadata.",
+    "Removed \"Apple Silicon (M1 or newer)\" from technologies: not found in README or metadata.",
+    "Removed \"AMD Radeon / AMD Ryzen AI Max\" from technologies: not found in README or metadata."
+  ]
+}
