@@ -1,0 +1,60 @@
+{
+  "fullName": "jesdga95/basalt",
+  "cacheKey": "51674ccc8420065845150f5964853324",
+  "generatedAt": "2026-12-08T23:49:36.639Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "97be72bfdfa06ef02b59bffe3c607fde88c70778",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Basalt is a local inference engine optimised for NVIDIA Blackwell GPUs (such as sm_120 and sm_121 on Linux and Windows), capable of offloading unaccommodated mixture-of-experts parameters into system RAM and exposing an HTTP server compatible with OpenAI and Anthropic APIs.",
+    "intendedUsers": [
+      "Machine learning engineers running modern large language models locally on NVIDIA Blackwell hardware",
+      "Developers seeking OpenAI- and Anthropic-compatible local model serving with multi-GPU and RAM offloading",
+      "C++ developers studying GPU kernel implementations and local inference runtimes"
+    ],
+    "documentedTechnologies": [
+      "C++",
+      "CUDA 13",
+      "CMake",
+      "Ninja",
+      "GCC 13+",
+      "Python 3.12+",
+      "FFmpeg",
+      "NVDEC",
+      "AVX2"
+    ],
+    "learningOpportunities": [
+      "Understanding architecture and runtime optimisations targeting NVIDIA Blackwell compute capability (sm_120, sm_121)",
+      "Techniques for hybrid offloading of mixture-of-experts (MoE) parameters between VRAM and system RAM",
+      "Implementing inference servers with multi-protocol support (OpenAI and Anthropic API compatibility)",
+      "Multi-GPU inference modes (peer-to-peer and split configurations)",
+      "Applying advanced quantization schemes such as STQ-Trellis per-expert trellis quantization and NVFP4 formats"
+    ],
+    "smallExperiment": {
+      "title": "Inspect repository structure and configuration schema",
+      "steps": [
+        "Clone the repository: git clone https://github.com/jesdga95/basalt",
+        "Navigate to the cloned directory: cd basalt",
+        "Inspect CMakeLists.txt to examine build flags and model compilation targets (-DBASALT_MODELS)",
+        "Review the docs/ directory and sample configuration files to understand server options, memory modes, and engine settings"
+      ]
+    },
+    "caveats": [
+      "Strict hardware requirement: requires NVIDIA Blackwell GPUs (compute capability 12.0 or 12.1) and CUDA 13.",
+      "Prebuilt Linux binaries require glibc 2.38 and libstdc++ with GLIBCXX_3.4.32, making them incompatible with older distributions like Ubuntu 22.04 unless built from source or run via container.",
+      "Large language model weights require significant disk space and system RAM for offloaded MoE experts."
+    ],
+    "sources": [
+      {
+        "label": "Repository on GitHub",
+        "url": "https://github.com/jesdga95/basalt"
+      },
+      {
+        "label": "Project Website",
+        "url": "https://basalt.jgulfo.com"
+      }
+    ]
+  },
+  "validationNotes": []
+}
