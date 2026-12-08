@@ -1,41 +1,45 @@
 {
   "fullName": "Niko1221/Strata",
-  "cacheKey": "d43633527da2ba66b54bf28798a27adb",
-  "generatedAt": "2026-12-07T19:54:47.711Z",
+  "cacheKey": "89f2959a11ef57693ab2ad72da528ec2",
+  "generatedAt": "2026-12-08T18:42:45.723Z",
   "model": "gemini-3.8-flash",
   "promptVersion": "learn-v1",
-  "readmeSha": "c4b8cf77b7048c6613fa819a83ba19b9ec749d90",
+  "readmeSha": "75e59bdc4161fce5ce15c2ec45844eb019f065c0",
   "origin": "live",
   "summary": {
-    "whatItDoes": "Strata is an inference engine and desktop/terminal application that enables users to run large AI models locally across consumer hardware (Windows, Linux, macOS) supporting Intel, AMD, NVIDIA, and Apple Silicon chips.",
+    "whatItDoes": "Strata is a local AI inference engine and desktop/terminal application that runs large AI models on consumer hardware across Windows, Linux, and macOS. It provides OpenAI- and Anthropic-compatible APIs for integration with developer tools and supports diverse GPU and NPU architectures.",
     "intendedUsers": [
-      "Developers seeking to integrate local AI models with coding tools via OpenAI- or Anthropic-compatible APIs",
-      "Users wanting to chat, code, and work with images locally using their own consumer hardware without creating an account"
+      "Developers looking to integrate local models into coding tools via standard APIs",
+      "End users wanting a desktop chat and multi-modal interface running models locally",
+      "Hardware enthusiasts running large AI models on consumer GPUs and systems"
     ],
     "documentedTechnologies": [
       "C++",
-      "Docker",
-      "PowerShell",
       "GGUF",
-      "NVIDIA GeForce RTX",
+      "PowerShell",
+      "Shell",
+      "Docker",
       "Intel Arc"
     ],
     "learningOpportunities": [
-      "Structuring local model distribution packs and hardware-dependent engine downloads",
-      "Exposing local inference endpoints via OpenAI- and Anthropic-compatible APIs to connect to developer tooling",
-      "Designing cross-platform installation workflows across Linux, Windows, and macOS for AI runtimes"
+      "How to structure a multi-platform local inference engine across Windows, macOS, and Linux",
+      "Techniques for exposing local models via OpenAI- and Anthropic-compatible API endpoints",
+      "Memory-aware model packaging and quantization choices (e.g. GGUF formats from providers like Unsloth and ISTA-DASLab)",
+      "Managing hardware acceleration targets across NVIDIA, AMD HIP, Intel, and Apple Silicon"
     ],
     "smallExperiment": {
-      "title": "Inspect repository documentation and build instructions",
+      "title": "Inspect repository structure and documentation",
       "steps": [
-        "Navigate to the repository at https://github.com/Niko1221/Strata",
-        "Read README.md at https://github.com/Niko1221/Strata/blob/main/README.md to review supported model formats and hardware tiers",
-        "Inspect the repository file tree to locate C++ source files, model configuration guides, and source build documentation (such as docs/SOURCE_INSTALL.md)"
+        "Clone the repository using git clone https://github.com/Niko1221/Strata",
+        "Inspect the docs directory to review architecture, build notes, and compatibility guides",
+        "Examine the C++ source files to see how hardware backends and inference pipelines are organised",
+        "Verify setup instructions for containerised execution in docs/DOCKER.md without running unreviewed binaries"
       ]
     },
     "caveats": [
-      "Hardware compatibility varies significantly across GPU families; some setups (like AMD RX 6000 series) are explicitly labelled experimental.",
-      "The README does not provide detailed C++ architecture or source build instructions directly; they are deferred to external doc files."
+      "The README refers to external documentation files (e.g. docs/MODELS.md, docs/INSTALL.md) for full configuration, build instructions, and compatibility details.",
+      "Hardware compatibility varies by operating system (e.g. Intel Arc is documented specifically for Linux).",
+      "Large models require substantial GPU VRAM or system RAM as specified in the model packs."
     ],
     "sources": [
       {
@@ -43,14 +47,14 @@
         "url": "https://github.com/Niko1221/Strata"
       },
       {
-        "label": "README.md",
+        "label": "Repository README",
         "url": "https://github.com/Niko1221/Strata/blob/main/README.md"
       }
     ]
   },
   "validationNotes": [
-    "Removed \"Shell (sh, curl)\" from technologies: not found in README or metadata.",
-    "Removed \"Apple Silicon (M1 or newer)\" from technologies: not found in README or metadata.",
-    "Removed \"AMD Radeon / AMD Ryzen AI Max\" from technologies: not found in README or metadata."
+    "Removed \"NVIDIA CUDA / RTX\" from technologies: not found in README or metadata.",
+    "Removed \"AMD HIP / Radeon\" from technologies: not found in README or metadata.",
+    "Removed \"Apple Silicon (Metal/ARM)\" from technologies: not found in README or metadata."
   ]
 }

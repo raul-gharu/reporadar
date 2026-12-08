@@ -1,0 +1,59 @@
+{
+  "fullName": "RinDig/icm-architect",
+  "cacheKey": "d91c101ecc83aa08f580797fe340e02a",
+  "generatedAt": "2026-12-08T18:41:24.813Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "4363d15909d7bfb8769f596f96621808fb176021",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Provides an agent skill based on Interpretable Context Methodology (ICM) that designs processes, ideas, or problems into folder-based agent architectures, or restructures existing folders and repositories into one using sequences, shelves, and catalogs.",
+    "intendedUsers": [
+      "Developers and agent users organising workflows into folder-based agent architectures",
+      "Users of Agent Skills-compatible tools like Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, and GitHub Copilot"
+    ],
+    "documentedTechnologies": [
+      "Python",
+      "Markdown",
+      "Git",
+      "Codex",
+      "Gemini CLI",
+      "Hermes Agent",
+      "Claude Code",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "learningOpportunities": [
+      "Understanding Interpretable Context Methodology (ICM) and how folder hierarchy, numbered folders, and Markdown files can replace complex agent orchestration code",
+      "Applying the three ICM core primitives: sequence, shelf, and catalog",
+      "Learning the Agent Skills standard using SKILL.md and AGENTS.md entry files",
+      "Restructuring existing directories by auditing and categorising files into catalog, contract, factory, product, or dead types",
+      "Executing the 'walk test' validation approach to ensure an agent without prior memory can navigate files independently"
+    ],
+    "smallExperiment": {
+      "title": "Inspect the ICM Architect skill structure and core methodology",
+      "steps": [
+        "Clone the repository using git clone https://github.com/RinDig/icm-architect",
+        "Read SKILL.md to inspect how agent instructions and routing references are structured",
+        "Examine the assets/templates/ and references/ directories to see provided workspace templates and guidance",
+        "Inspect the standard-library Python scripts in scripts/ to see how link checks, index generation, and quote validations are implemented"
+      ]
+    },
+    "caveats": [
+      "Scripts require Python 3 and shell access; agents without shell capabilities cannot run the validation scripts.",
+      "The skill folder must strictly retain the name 'icm-architect' to function correctly according to the installation rules.",
+      "Restructuring workflows require human or external review of migration proposals before applying changes."
+    ],
+    "sources": [
+      {
+        "label": "icm-architect Repository",
+        "url": "https://github.com/RinDig/icm-architect"
+      },
+      {
+        "label": "icm-architect README.md",
+        "url": "https://github.com/RinDig/icm-architect/blob/main/README.md"
+      }
+    ]
+  },
+  "validationNotes": []
+}
