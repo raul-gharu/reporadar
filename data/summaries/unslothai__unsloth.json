@@ -1,0 +1,69 @@
+{
+  "fullName": "unslothai/unsloth",
+  "cacheKey": "e27dc035f9d707552100c174c53a01f4",
+  "generatedAt": "2026-12-09T21:15:45.371Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "1399db9020553ecff8beba42c7de64a19f2f59f5",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Unsloth provides a desktop application, web UI (Unsloth Studio), and code-based library (Unsloth Core) to run, train, fine-tune, and deploy large language models and diffusion models locally. It supports accelerated fine-tuning with reduced VRAM usage across multiple hardware backends, local agent integration, and serving via an OpenAI-compatible API.",
+    "intendedUsers": [
+      "Machine learning engineers fine-tuning LLMs and diffusion models",
+      "Developers seeking to connect local models to coding agents like Claude Code and OpenAI Codex",
+      "Users wanting a local desktop or self-hosted web interface to serve and train AI models"
+    ],
+    "documentedTechnologies": [
+      "Python",
+      "Docker",
+      "uv",
+      "Vulkan",
+      "GGUF",
+      "MLX",
+      "NVFP4",
+      "FP8",
+      "Cloudflare",
+      "Homebrew",
+      "Winget"
+    ],
+    "learningOpportunities": [
+      "How to configure local LLM serving to connect directly with agentic development tools via CLI commands",
+      "Techniques for exposing local model services via reverse proxies, custom domains, or Cloudflare tunnels",
+      "Packaging and distributing AI tooling across Desktop apps, web studios, and modular Python libraries",
+      "VRAM-efficient fine-tuning workflows including LoRA, QLoRA, RL, GRPO, and DPO"
+    ],
+    "smallExperiment": {
+      "title": "Install Unsloth Core in an isolated virtual environment",
+      "steps": [
+        "Open a shell and ensure Python 3.13 and uv are installed.",
+        "Create an isolated virtual environment: uv venv unsloth_test --python 3.13.",
+        "Activate the environment using source unsloth_test/bin/activate (or .\\unsloth_test\\Scripts\\activate on Windows).",
+        "Install Unsloth using uv pip install unsloth --torch-backend=auto.",
+        "Verify the CLI installation safely by running unsloth --help without launching services."
+      ]
+    },
+    "caveats": [
+      "The README file cuts off abruptly in the notebooks table section.",
+      "Server-side tools are enabled by default, requiring precautions (like setting a strong password or using --disable-tools) when exposing the UI across networks.",
+      "Windows installations require installing torchao prior to running uv pip install unsloth to prevent dependency resolution issues.",
+      "Some features, such as Codex lean mode, require specific minimum agent versions (e.g., Codex 0.147.0+)."
+    ],
+    "sources": [
+      {
+        "label": "Repository on GitHub",
+        "url": "https://github.com/unslothai/unsloth"
+      },
+      {
+        "label": "Unsloth README",
+        "url": "https://github.com/unslothai/unsloth/blob/main/README.md"
+      },
+      {
+        "label": "Unsloth Official Website",
+        "url": "https://unsloth.ai"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"PyTorch / torchao\" from technologies: not found in README or metadata."
+  ]
+}

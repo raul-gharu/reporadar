@@ -1,0 +1,61 @@
+{
+  "fullName": "magnitudedev/magnitude",
+  "cacheKey": "36f4dc7b5adde02d11ab5afa22a6bde1",
+  "generatedAt": "2026-12-09T21:14:20.135Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "72212723149272a5b9505ad2085bf7abb7eaae53",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Magnitude is an open-source inference engine designed to run large open models across consumer hardware by distributing model layers and sparse Mixture of Experts (MoE) across GPU VRAM, system RAM, and SSD storage. It compiles hardware-tuned kernels per model, prefetches upcoming experts across memory tiers, manages KV cache memory dynamically, and exposes an OpenAI-compatible API to connect with various developer agents.",
+    "intendedUsers": [
+      "Developers seeking to run large open-source language and MoE models on local Macs or PCs",
+      "Users running autonomous agents locally without token fees or external cloud dependencies",
+      "System administrators setting up self-hosted inference servers on everyday hardware"
+    ],
+    "documentedTechnologies": [
+      "Rust",
+      "Apple Silicon",
+      "Docker",
+      "Hugging Face",
+      "OpenAI-compatible API"
+    ],
+    "learningOpportunities": [
+      "Approaches to tiered memory management (VRAM to RAM to NVMe SSD) for sparse MoE model execution",
+      "Techniques for speculative decoding and prefetching experts during token generation",
+      "Practices for compiling and tuning hardware-specific compute kernels automatically",
+      "Techniques for managing memory footprint using dynamic KV cache sizing and shared prefix caches"
+    ],
+    "smallExperiment": {
+      "title": "Inspect repository structure and licensing",
+      "steps": [
+        "Open https://github.com/magnitudedev/magnitude in a web browser.",
+        "Review the repository's file layout and Rust source code to see how tiered caching and kernel compilation are organized.",
+        "Check the LICENSE file to confirm Apache-2.0 terms.",
+        "Read README.md to see compatibility requirements and supported agent integrations."
+      ]
+    },
+    "caveats": [
+      "Kernel compilation and automatic hardware tuning details are not expanded upon in the README.",
+      "Specific supported model families are referenced via external web pages rather than detailed within the README.",
+      "Hardware performance benchmarks are not provided directly in the repository documentation."
+    ],
+    "sources": [
+      {
+        "label": "GitHub Repository: magnitudedev/magnitude",
+        "url": "https://github.com/magnitudedev/magnitude"
+      },
+      {
+        "label": "Magnitude Website",
+        "url": "https://magnitude.dev"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"NVIDIA GPUs\" from technologies: not found in README or metadata.",
+    "Removed \"AMD GPUs\" from technologies: not found in README or metadata.",
+    "Removed \"Intel GPUs / CPUs\" from technologies: not found in README or metadata.",
+    "Removed \"NVMe SSD / PCIe\" from technologies: not found in README or metadata.",
+    "Removed \"GGUF format\" from technologies: not found in README or metadata."
+  ]
+}
