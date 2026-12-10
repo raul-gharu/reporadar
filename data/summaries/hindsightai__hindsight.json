@@ -1,0 +1,61 @@
+{
+  "fullName": "hindsightai/hindsight",
+  "cacheKey": "d4401a932ada0fba94c31579f3b04a9f",
+  "generatedAt": "2026-12-10T22:57:43.875Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "2f7a33856ca20af2883c34090ba591b0c9169352",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Hindsight is an agent memory system designed to enable AI agents to retain, recall, and reflect on information over time rather than merely storing conversational logs. It can run as a standalone server, embedded in Python, or via a managed cloud service, integrating with various LLM providers and agent frameworks to maintain stateful memory banks across interactions.",
+    "intendedUsers": [
+      "AI agent developers",
+      "Software engineers building conversational AI and assistants",
+      "Enterprises and startups implementing long-term memory for LLMs"
+    ],
+    "documentedTechnologies": [
+      "Python",
+      "Node.js",
+      "TypeScript",
+      "Go",
+      "Docker",
+      "Docker Compose",
+      "Kubernetes",
+      "Helm",
+      "PostgreSQL",
+      "Oracle AI Database",
+      "LiteLLM"
+    ],
+    "learningOpportunities": [
+      "Learn the mechanics of agent memory operations: retain, recall, and reflect.",
+      "Understand how to wrap standard LLM API clients (e.g. OpenAI, Anthropic via LiteLLM) to automatically manage memory retrieval and storage.",
+      "Explore patterns for embedding an in-process memory server versus running a client-server architecture with external databases like PostgreSQL."
+    ],
+    "smallExperiment": {
+      "title": "Local Python Embedded Memory Test",
+      "steps": [
+        "Create an isolated virtual environment and run `pip install hindsight-all` (or `hindsight-all-slim` if using an Intel Mac).",
+        "Set your LLM API key environment variable (e.g. `OPENAI_API_KEY`).",
+        "Create a brief script that imports `HindsightServer` and `HindsightClient` from `hindsight`.",
+        "Initialise `HindsightServer` within a context manager pointing to your LLM provider.",
+        "Connect `HindsightClient` to `server.url`, call `client.retain()` with a sample fact, and execute `client.recall()` to observe retrieved memories."
+      ]
+    },
+    "caveats": [
+      "Requires access to an LLM provider (or local LLM server) with valid API credentials to operate core functions.",
+      "Intel Mac (x86_64) users must use `hindsight-all-slim` instead of standard packages for embedded setups.",
+      "The README cuts off mid-section near the agent framework integrations table, leaving details on memory types, decision models, and certain integrations unstated."
+    ],
+    "sources": [
+      {
+        "label": "Hindsight GitHub Repository",
+        "url": "https://github.com/hindsightai/hindsight"
+      },
+      {
+        "label": "Hindsight Documentation",
+        "url": "https://hindsight.ai/oss"
+      }
+    ]
+  },
+  "validationNotes": []
+}
