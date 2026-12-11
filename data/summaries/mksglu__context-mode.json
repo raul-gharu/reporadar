@@ -1,0 +1,59 @@
+{
+  "fullName": "mksglu/context-mode",
+  "cacheKey": "ecb7d68e941ae02c36d35f3ecf41fac1",
+  "generatedAt": "2026-12-11T06:12:18.634Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "a38c0068c1d7c0f6e5e2f9f8befdcc96fcffc52b",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Context Mode is a local plugin and Model Context Protocol (MCP) tool suite designed to prevent large tool outputs from overwhelming a coding agent's context window. It executes agent operations (such as command execution, web fetching, and file reading) in a local sandbox, indexes the full output into a local SQLite database using FTS5 search, and returns only the concise requested information or script outputs back into the context window.",
+    "intendedUsers": [
+      "Developers using AI coding agents (such as Claude Code, Codex, Gemini CLI, Pi, OpenCode, and Copilot CLI)",
+      "Engineers seeking to reduce context window token usage and operational costs during agentic workflows"
+    ],
+    "documentedTechnologies": [
+      "JavaScript",
+      "SQLite",
+      "SQLite FTS5",
+      "Git",
+      "Git Bash",
+      "npm"
+    ],
+    "learningOpportunities": [
+      "How to intercept agent tool executions and web/command outputs using hooks and MCP servers",
+      "Patterns for offloading large context outputs to an embedded SQLite database using FTS5 full-text indexing",
+      "Techniques for multi-agent plugin integration across diverse CLI assistants (e.g., Claude Code, Codex, Gemini CLI, Copilot CLI)",
+      "Approaches to sandbox code execution locally to process data and return minimal responses ('Code Mode')"
+    ],
+    "smallExperiment": {
+      "title": "Inspect setup and run doctor checks in a Node.js container",
+      "steps": [
+        "Start a safe, non-root Node.js container (Node 24 or newer).",
+        "Install the package globally via npm: npm install -g context-mode.",
+        "Run the diagnostic command to check tool availability and environment readiness: context-mode doctor.",
+        "Review the generated directory structure and local database initialisation under ~/.context-mode."
+      ]
+    },
+    "caveats": [
+      "Requires Node.js version 24.15.0 or later.",
+      "On Windows, Git for Windows is required as shell tools rely on Git Bash.",
+      "The README snippet is truncated at the end, so details about subsequent benchmarks and tools are incomplete.",
+      "Some features like 'Gateway Recall' and 'Gateway Memory' refer to Context Mode Gateway, which is an external hosted service rather than the free local plugin."
+    ],
+    "sources": [
+      {
+        "label": "Context Mode GitHub Repository",
+        "url": "https://github.com/mksglu/context-mode"
+      },
+      {
+        "label": "Context Mode Website",
+        "url": "https://contextmode.ai"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"Node.js\" from technologies: not found in README or metadata.",
+    "Removed \"Model Context Protocol (MCP)\" from technologies: not found in README or metadata."
+  ]
+}
