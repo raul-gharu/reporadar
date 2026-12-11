@@ -1,59 +1,51 @@
 {
   "fullName": "mksglu/context-mode",
-  "cacheKey": "ecb7d68e941ae02c36d35f3ecf41fac1",
-  "generatedAt": "2026-12-11T06:12:18.634Z",
+  "cacheKey": "cb50dd7dc3472fe531d1ccfb2b2d9c26",
+  "generatedAt": "2026-12-11T23:40:58.456Z",
   "model": "gemini-3.8-flash",
   "promptVersion": "learn-v1",
-  "readmeSha": "a38c0068c1d7c0f6e5e2f9f8befdcc96fcffc52b",
+  "readmeSha": "3a328be7d8a7da75706aaa4ff4a86ff3de8f746b",
   "origin": "live",
   "summary": {
-    "whatItDoes": "Context Mode is a local plugin and Model Context Protocol (MCP) tool suite designed to prevent large tool outputs from overwhelming a coding agent's context window. It executes agent operations (such as command execution, web fetching, and file reading) in a local sandbox, indexes the full output into a local SQLite database using FTS5 search, and returns only the concise requested information or script outputs back into the context window.",
+    "whatItDoes": "Acts as a local plugin and MCP server for coding agents, running tool operations in a local sandbox and indexing outputs in SQLite (FTS5) to minimise context window usage.",
     "intendedUsers": [
-      "Developers using AI coding agents (such as Claude Code, Codex, Gemini CLI, Pi, OpenCode, and Copilot CLI)",
-      "Engineers seeking to reduce context window token usage and operational costs during agentic workflows"
+      "Developers using coding agents such as Claude Code, Codex, Gemini CLI, Copilot CLI, and others who want to reduce context window consumption."
     ],
     "documentedTechnologies": [
       "JavaScript",
-      "SQLite",
-      "SQLite FTS5",
-      "Git",
-      "Git Bash",
       "npm"
     ],
     "learningOpportunities": [
-      "How to intercept agent tool executions and web/command outputs using hooks and MCP servers",
-      "Patterns for offloading large context outputs to an embedded SQLite database using FTS5 full-text indexing",
-      "Techniques for multi-agent plugin integration across diverse CLI assistants (e.g., Claude Code, Codex, Gemini CLI, Copilot CLI)",
-      "Approaches to sandbox code execution locally to process data and return minimal responses ('Code Mode')"
+      "Learn how to implement Model Context Protocol (MCP) tools and skills for coding agents.",
+      "Understand techniques for intercepting agent tool executions and storing large outputs off-context using local SQLite indexing.",
+      "Study multi-agent CLI plugin configuration patterns across agents like Claude Code, Codex, Pi, OpenCode, and Copilot CLI."
     ],
     "smallExperiment": {
-      "title": "Inspect setup and run doctor checks in a Node.js container",
+      "title": "Inspect the CLI setup and doctor commands in a safe container",
       "steps": [
-        "Start a safe, non-root Node.js container (Node 24 or newer).",
+        "Open a clean container or environment with Node.js 24+ installed.",
         "Install the package globally via npm: npm install -g context-mode.",
-        "Run the diagnostic command to check tool availability and environment readiness: context-mode doctor.",
-        "Review the generated directory structure and local database initialisation under ~/.context-mode."
+        "Run context-mode --help to inspect the available subcommands and flags.",
+        "Run context-mode doctor to view the environment diagnostics and compatibility checks without modifying host agent configurations."
       ]
     },
     "caveats": [
-      "Requires Node.js version 24.15.0 or later.",
-      "On Windows, Git for Windows is required as shell tools rely on Git Bash.",
-      "The README snippet is truncated at the end, so details about subsequent benchmarks and tools are incomplete.",
-      "Some features like 'Gateway Recall' and 'Gateway Memory' refer to Context Mode Gateway, which is an external hosted service rather than the free local plugin."
+      "Requires Node.js 24.15.0 or later.",
+      "Windows environments require Git for Windows to run shell tools via Git Bash.",
+      "The README ends abruptly in the middle of a sentence, meaning details in subsequent sections are incomplete or unavailable.",
+      "Some agents require extra approval or trusting steps (for example, Codex asks to trust plugin hooks after updates)."
     ],
     "sources": [
       {
-        "label": "Context Mode GitHub Repository",
-        "url": "https://github.com/mksglu/context-mode"
-      },
-      {
-        "label": "Context Mode Website",
-        "url": "https://contextmode.ai"
+        "label": "GitHub Repository README",
+        "url": "https://github.com/mksglu/context-mode/blob/main/README.md"
       }
     ]
   },
   "validationNotes": [
-    "Removed \"Node.js\" from technologies: not found in README or metadata.",
+    "Removed \"Node.js (Node 24.15.0 or later)\" from technologies: not found in README or metadata.",
+    "Removed \"SQLite (SQLite FTS5)\" from technologies: not found in README or metadata.",
+    "Removed \"Git for Windows / Git Bash\" from technologies: not found in README or metadata.",
     "Removed \"Model Context Protocol (MCP)\" from technologies: not found in README or metadata."
   ]
 }
