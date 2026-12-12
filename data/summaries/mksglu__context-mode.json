@@ -1,51 +1,54 @@
 {
   "fullName": "mksglu/context-mode",
-  "cacheKey": "cb50dd7dc3472fe531d1ccfb2b2d9c26",
-  "generatedAt": "2026-12-11T23:40:58.456Z",
+  "cacheKey": "7e6625d659886394f163ec9dd203448f",
+  "generatedAt": "2026-12-12T06:11:36.025Z",
   "model": "gemini-3.8-flash",
   "promptVersion": "learn-v1",
-  "readmeSha": "3a328be7d8a7da75706aaa4ff4a86ff3de8f746b",
+  "readmeSha": "85b89dba5c380b5f42eefd56076f24d8028e181a",
   "origin": "live",
   "summary": {
-    "whatItDoes": "Acts as a local plugin and MCP server for coding agents, running tool operations in a local sandbox and indexing outputs in SQLite (FTS5) to minimise context window usage.",
+    "whatItDoes": "Acts as a local plugin and MCP server for various coding agents to minimise context window consumption. It intercepts tool executions, web fetches, and file operations to run them in a local sandbox, indexes the full output into a local SQLite FTS5 database, and returns only relevant excerpts or search results to the agent.",
     "intendedUsers": [
-      "Developers using coding agents such as Claude Code, Codex, Gemini CLI, Copilot CLI, and others who want to reduce context window consumption."
+      "Developers using AI coding agents who want to reduce context window usage and token consumption.",
+      "Engineers seeking local-first, zero-telemetry tool execution and indexing for their coding assistants."
     ],
     "documentedTechnologies": [
-      "JavaScript",
-      "npm"
+      "JavaScript"
     ],
     "learningOpportunities": [
-      "Learn how to implement Model Context Protocol (MCP) tools and skills for coding agents.",
-      "Understand techniques for intercepting agent tool executions and storing large outputs off-context using local SQLite indexing.",
-      "Study multi-agent CLI plugin configuration patterns across agents like Claude Code, Codex, Pi, OpenCode, and Copilot CLI."
+      "How to intercept agent commands using custom lifecycle hooks and MCP tooling.",
+      "Techniques for indexing large command outputs into local SQLite databases to implement semantic or full-text filtering before returning context to an LLM.",
+      "Designing cross-agent integration architecture supporting multiple CLI tools (e.g. Claude Code, Codex, Gemini CLI, Pi, OpenCode)."
     ],
     "smallExperiment": {
-      "title": "Inspect the CLI setup and doctor commands in a safe container",
+      "title": "Inspect global setup and doctor validation",
       "steps": [
-        "Open a clean container or environment with Node.js 24+ installed.",
-        "Install the package globally via npm: npm install -g context-mode.",
-        "Run context-mode --help to inspect the available subcommands and flags.",
-        "Run context-mode doctor to view the environment diagnostics and compatibility checks without modifying host agent configurations."
+        "Ensure Node.js 24.15.0 or later is installed in an isolated test environment.",
+        "Install the package globally using npm: npm i -g context-mode.",
+        "Run the diagnostic doctor tool using 'context-mode doctor' to view planned environment checks and supported agent detections without modifying agent configurations.",
+        "Clean up the test environment by uninstalling the package using npm rm -g context-mode."
       ]
     },
     "caveats": [
-      "Requires Node.js 24.15.0 or later.",
-      "Windows environments require Git for Windows to run shell tools via Git Bash.",
-      "The README ends abruptly in the middle of a sentence, meaning details in subsequent sections are incomplete or unavailable.",
-      "Some agents require extra approval or trusting steps (for example, Codex asks to trust plugin hooks after updates)."
+      "Requires a modern Node.js runtime (version 24.15.0 or higher).",
+      "Windows users must have Git for Windows installed for shell tool execution via Git Bash.",
+      "The README cuts off abruptly towards the end; detailed tool definitions and benchmark specifics beyond the truncated excerpt are incomplete."
     ],
     "sources": [
       {
-        "label": "GitHub Repository README",
-        "url": "https://github.com/mksglu/context-mode/blob/main/README.md"
+        "label": "Context Mode GitHub Repository",
+        "url": "https://github.com/mksglu/context-mode"
+      },
+      {
+        "label": "Context Mode Official Website",
+        "url": "https://contextmode.ai"
       }
     ]
   },
   "validationNotes": [
-    "Removed \"Node.js (Node 24.15.0 or later)\" from technologies: not found in README or metadata.",
-    "Removed \"SQLite (SQLite FTS5)\" from technologies: not found in README or metadata.",
-    "Removed \"Git for Windows / Git Bash\" from technologies: not found in README or metadata.",
-    "Removed \"Model Context Protocol (MCP)\" from technologies: not found in README or metadata."
+    "Removed \"Node.js (>= 24.15.0)\" from technologies: not found in README or metadata.",
+    "Removed \"SQLite (with FTS5)\" from technologies: not found in README or metadata.",
+    "Removed \"Model Context Protocol (MCP)\" from technologies: not found in README or metadata.",
+    "Removed \"Git / Git Bash\" from technologies: not found in README or metadata."
   ]
 }
