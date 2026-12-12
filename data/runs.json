@@ -550,5 +550,13 @@
     "status": "success",
     "date": "2026-12-12",
     "message": "Collected 15 repositories."
+  },
+  {
+    "runId": "2026-12-12T22:19:58.658Z-2880",
+    "startedAt": "2026-12-12T22:19:58.658Z",
+    "finishedAt": "2026-12-12T22:19:58.717Z",
+    "status": "skipped",
+    "date": "2026-12-12",
+    "message": "Snapshot for 2026-12-12 already collected at 2026-12-12T06:10:56.786Z; nothing to do."
   }
 ]
