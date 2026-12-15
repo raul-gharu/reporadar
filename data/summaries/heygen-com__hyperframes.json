@@ -1,0 +1,60 @@
+{
+  "fullName": "heygen-com/hyperframes",
+  "cacheKey": "b3343e1ac35cc85ec12ee05cd810cadb",
+  "generatedAt": "2026-12-15T01:59:06.117Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "bbc3fff86abd69c2cde7e4256b9e8a8eb141a609",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "HyperFrames is an open-source framework and AI video editor by HeyGen that turns HTML, CSS, JavaScript, media, and seekable animations into deterministic MP4 videos without requiring React. It can be used via a browser-based Studio, a desktop application, coding agent integrations, or a command-line interface.",
+    "intendedUsers": [
+      "Developers creating programmatic video and motion graphics pipelines",
+      "Engineers using AI coding agents like Claude Code, Codex, or Cursor to generate and edit video",
+      "Content creators making social videos, explainers, and product demos"
+    ],
+    "documentedTechnologies": [
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Node.js",
+      "FFmpeg",
+      "AWS Lambda",
+      "GSAP",
+      "Puppeteer",
+      "MCP"
+    ],
+    "learningOpportunities": [
+      "Techniques for rendering seekable web animations (HTML/CSS/JS) into deterministic MP4 videos without React",
+      "Designing agent skills and marketplace integration manifests (.agents/plugins/marketplace.json) for coding agents",
+      "Structuring video production loops that encompass planning, HTML authoring, previewing, and rendering",
+      "Automating motion graphics generation using CLI tools or cloud functions like AWS Lambda"
+    ],
+    "smallExperiment": {
+      "title": "Explore the HyperFrames Studio Demo in Browser",
+      "steps": [
+        "Open your browser and navigate to https://hyperframes.studio.",
+        "Review the features available on the free plan without installing local dependencies.",
+        "Inspect the generated web-based video structures to see how HTML and CSS are used to render video frames."
+      ]
+    },
+    "caveats": [
+      "Local rendering requires Node.js 22.19+ and FFmpeg installed on the system.",
+      "The README ends abruptly in the middle of a skill description table.",
+      "Pro-tier AI generation models (e.g., HeyGen Video 1, Seedance 2.5, Lyria 3 Pro) require a paid subscription and credits.",
+      "Community skills are community-maintained and must be reviewed before use."
+    ],
+    "sources": [
+      {
+        "label": "GitHub Repository README",
+        "url": "https://github.com/heygen-com/hyperframes/blob/main/README.md"
+      },
+      {
+        "label": "HyperFrames Studio Website",
+        "url": "https://hyperframes.studio"
+      }
+    ]
+  },
+  "validationNotes": []
+}

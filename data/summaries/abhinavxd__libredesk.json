@@ -1,0 +1,57 @@
+{
+  "fullName": "abhinavxd/libredesk",
+  "cacheKey": "d895b1d3c7cd7ec0007ef2e57987316b",
+  "generatedAt": "2026-12-15T01:59:45.794Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "62141b5bf6ab80d58eba9a952d1099036d0b6066",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "LibreDesk is an open-source, self-hosted customer support platform distributed as a single binary. It provides a shared inbox handling email, live chat, and WhatsApp, alongside a multilingual knowledge base, AI-assisted answering, agent copilot features, workflow automations, and reporting.",
+    "intendedUsers": [
+      "Customer support and success teams seeking a self-hosted alternative to Intercom, Zendesk, or Chatwoot",
+      "System administrators looking to host lightweight helpdesk infrastructure",
+      "Developers integrating customer support workflows and webhooks"
+    ],
+    "documentedTechnologies": [
+      "Go",
+      "Vue.js 3",
+      "Shadcn UI",
+      "Redis",
+      "Docker",
+      "Meta Cloud API",
+      "OIDC"
+    ],
+    "learningOpportunities": [
+      "Study how a multi-channel support inbox is structured and served from a single Go backend binary.",
+      "Examine integration with Vue.js 3 and Shadcn UI for real-time live chat and administrative dashboards.",
+      "Observe patterns for interacting with external messaging APIs, such as the Meta Cloud API for WhatsApp.",
+      "Inspect background services and caching architectures using Postgres and Redis alongside Go."
+    ],
+    "smallExperiment": {
+      "title": "Evaluate features via official documentation and live demo",
+      "steps": [
+        "Navigate to the official project homepage at https://libredesk.io.",
+        "Review the documented feature set covering the shared inbox, help centre, and AI capabilities.",
+        "Access the official hosted live demo linked from the site to inspect the agent interface, knowledge base, and inbox organisation without deploying local infrastructure."
+      ]
+    },
+    "caveats": [
+      "External dependencies such as PostgreSQL and Redis are required for production operations beyond the single binary.",
+      "AI features and WhatsApp connectivity rely on third-party services and APIs (e.g., Meta Cloud API) which may require separate credentials."
+    ],
+    "sources": [
+      {
+        "label": "GitHub Repository",
+        "url": "https://github.com/abhinavxd/libredesk"
+      },
+      {
+        "label": "LibreDesk Website",
+        "url": "https://libredesk.io"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"PostgreSQL\" from technologies: not found in README or metadata."
+  ]
+}
