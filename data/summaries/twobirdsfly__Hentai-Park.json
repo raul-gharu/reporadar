@@ -1,0 +1,55 @@
+{
+  "fullName": "twobirdsfly/Hentai-Park",
+  "cacheKey": "6a231c430e8677d61fa6b8d88fd95a7b",
+  "generatedAt": "2026-12-16T02:31:05.669Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "cbbf556447dbbf3c123c7ee444ce51a5c1a47257",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Hentai-Park is a cross-platform adult media aggregator client designed for searching, reading, playing, subscribing to, and organising diverse adult content types (such as manga, video, audio, novels, and web games) across various third-party websites without hosting original content.",
+    "intendedUsers": [
+      "Adult users (18+) seeking a unified, cross-platform media reader and aggregator client in regions where legally permitted"
+    ],
+    "documentedTechnologies": [
+      "TypeScript",
+      "Android",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "learningOpportunities": [
+      "Explore how cross-platform client architecture handles multiple media forms (comics, video playback, novel readers, and web games).",
+      "Observe application backup and restore strategies, including encrypted `.parkbak` handling, credential management, and privacy features (app locks, incognito mode).",
+      "Understand multi-source aggregation architecture, including multi-site search, category filtering, and third-party plugin extension patterns."
+    ],
+    "smallExperiment": {
+      "title": "Review repository structure and licensing documentation",
+      "steps": [
+        "Navigate to the repository on GitHub at https://github.com/twobirdsfly/Hentai-Park.",
+        "Inspect the root directory layout to see how TypeScript source files and multi-platform clients (such as Android or Web) are arranged.",
+        "Open the README.md file at https://github.com/twobirdsfly/Hentai-Park/blob/main/README.md to review supported platform statuses and usage instructions."
+      ]
+    },
+    "caveats": [
+      "The software is strictly intended for adults (18+) in compliance with local laws.",
+      "Only the Android mobile version is officially recommended for daily use; tablet, iOS, desktop, and web builds are experimental, in development, or require self-hosting.",
+      "The client does not host content; external services and third-party sites dictate content availability, and some sites may require proxies or separate logins.",
+      "No automatic synchronisation exists between different client installations."
+    ],
+    "sources": [
+      {
+        "label": "twobirdsfly/Hentai-Park Repository",
+        "url": "https://github.com/twobirdsfly/Hentai-Park"
+      },
+      {
+        "label": "twobirdsfly/Hentai-Park README.md",
+        "url": "https://github.com/twobirdsfly/Hentai-Park/blob/main/README.md"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"iOS / iPadOS\" from technologies: not found in README or metadata.",
+    "Removed \"Linux (Ubuntu)\" from technologies: not found in README or metadata."
+  ]
+}
