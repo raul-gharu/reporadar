@@ -1,0 +1,60 @@
+{
+  "fullName": "openai/plugins",
+  "cacheKey": "64103ed2f7368b851583f21462b54a7c",
+  "generatedAt": "2026-12-17T13:17:45.634Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "e901b40b9d643a5f878157158759fa0a6d3e2909",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Provides a curated collection of Codex plugin examples, complete with manifests and optional companion surfaces such as skills, MCP configurations, agents, commands, and hooks.",
+    "intendedUsers": [
+      "Developers building or exploring Codex plugins",
+      "Engineers integrating tools, skills, or Model Context Protocol (MCP) surfaces into AI workflows"
+    ],
+    "documentedTechnologies": [
+      "JavaScript",
+      "Codex",
+      "SwiftUI",
+      "AppKit",
+      "Expo",
+      "React Native",
+      "EAS",
+      "Figma",
+      "Notion",
+      "Netlify",
+      "Remotion"
+    ],
+    "learningOpportunities": [
+      "Understand the structure and manifest requirements (`.codex-plugin/plugin.json`) for Codex plugins.",
+      "Learn how companion configurations like `.mcp.json`, `.app.json`, `skills/`, `agents/`, `commands/`, and `hooks.json` are arranged.",
+      "Examine marketplace metadata definitions in `.agents/plugins/marketplace.json` and `.agents/plugins/api_marketplace.json`."
+    ],
+    "smallExperiment": {
+      "title": "Explore Plugin Manifests and Structure",
+      "steps": [
+        "Clone the repository locally or inspect it on GitHub.",
+        "Navigate to the `plugins/` directory and open an example such as `plugins/figma` or `plugins/expo`.",
+        "Inspect the `.codex-plugin/plugin.json` file to see required manifest fields.",
+        "Check companion files such as `.mcp.json` or `skills/` to observe how tooling integrations are structured."
+      ]
+    },
+    "caveats": [
+      "The repository's licence is unknown.",
+      "The README offers minimal narrative guidance and relies on inspecting individual plugin directories for implementation details."
+    ],
+    "sources": [
+      {
+        "label": "OpenAI Plugins Repository README",
+        "url": "https://github.com/openai/plugins/blob/main/README.md"
+      },
+      {
+        "label": "OpenAI Plugins GitHub Repository",
+        "url": "https://github.com/openai/plugins"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"Google Slides\" from technologies: not found in README or metadata."
+  ]
+}
