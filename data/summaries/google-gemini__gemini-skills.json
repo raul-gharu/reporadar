@@ -1,0 +1,52 @@
+{
+  "fullName": "google-gemini/gemini-skills",
+  "cacheKey": "3b49b36d49b29589e6409c644b436c4f",
+  "generatedAt": "2026-12-17T18:09:00.336Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "b09f21a56f311ae4ee165c7c76b1d6d304917812",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Provides a library of context skills for AI coding agents and assistants to improve their code generation accuracy and adherence to best practices when interacting with the Gemini API, SDKs, and models.",
+    "intendedUsers": [
+      "Developers building applications with the Gemini API and SDKs",
+      "Users configuring AI coding assistants (such as Claude Code, Cursor, or OpenAI Codex) to work with Gemini services"
+    ],
+    "documentedTechnologies": [
+      "Python",
+      "TypeScript",
+      "Gemini API",
+      "WebRTC",
+      "WebSocket"
+    ],
+    "learningOpportunities": [
+      "How to configure and install agent skills across various AI development tools (Vercel skills CLI, Context7 CLI, Claude Code, Cursor, Codex, Antigravity)",
+      "Capabilities and feature coverage of the Gemini API (Interactions API, Decisions API, Live Interactions API, and BidiGenerateContent)",
+      "Techniques for real-time bidirectional streaming, audio/video generation, embeddings, RAG, and interactive world simulations using Gemini models"
+    ],
+    "smallExperiment": {
+      "title": "Browse available Gemini skills using the Vercel skills CLI",
+      "steps": [
+        "Open your shell in a safe, non-privileged directory.",
+        "Run 'npx skills add google-gemini/gemini-skills --list' to inspect the available skills interactively without modifying project source code.",
+        "Review the listed skills and choose one relevant to your target workflow (e.g., gemini-api-dev)."
+      ]
+    },
+    "caveats": [
+      "This is explicitly marked as not an officially supported Google product.",
+      "It is not eligible for the Google Open Source Software Vulnerability Rewards Program.",
+      "The 'vertex-ai-api-dev' skill has moved to a separate repository (skills/cloud/gemini-api) and is no longer directly in this repo."
+    ],
+    "sources": [
+      {
+        "label": "Repository on GitHub",
+        "url": "https://github.com/google-gemini/gemini-skills"
+      },
+      {
+        "label": "README.md",
+        "url": "https://github.com/google-gemini/gemini-skills/blob/main/README.md"
+      }
+    ]
+  },
+  "validationNotes": []
+}
