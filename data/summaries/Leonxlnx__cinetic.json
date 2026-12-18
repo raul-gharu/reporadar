@@ -1,0 +1,57 @@
+{
+  "fullName": "Leonxlnx/cinetic",
+  "cacheKey": "7660545f53518aa215e488618ec1a105",
+  "generatedAt": "2026-12-18T12:55:35.177Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "63f3be774152681519663a04bdcebe37d70d3090",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Provides a motion design and video editing skill called Cinetic Studio for coding agents, allowing agents to script, animate, cut to music, and check launch films or feature explainers from code.",
+    "intendedUsers": [
+      "Developers using coding agents such as Claude Code or Codex CLI",
+      "Motion designers and developers seeking code-driven video production"
+    ],
+    "documentedTechnologies": [
+      "TypeScript",
+      "Python",
+      "Remotion",
+      "numpy",
+      "scipy",
+      "skia-python",
+      "uharfbuzz",
+      "opencv-python-headless"
+    ],
+    "learningOpportunities": [
+      "How to structure motion design and editing agent skills for Codex CLI and Claude Code",
+      "Techniques for rendering video and evaluating pace and cuts programmatically using Python and FFmpeg",
+      "Compositing effects, lettering, and audio alignment patterns driven by agent instructions"
+    ],
+    "smallExperiment": {
+      "title": "Inspect fx_preview and tempo scripts",
+      "steps": [
+        "Clone the repository Leonxlnx/cinetic locally",
+        "Read skills/cinetic-studio/scripts/fx_preview.py to observe how the silent test and contact sheet are generated",
+        "Inspect skills/cinetic-studio/scripts/tempo.py to understand how pacing analysis is computed",
+        "Examine skills/cinetic-studio/SKILL.md to review the prompt and tool definitions exposed to coding agents"
+      ]
+    },
+    "caveats": [
+      "Rendering locally requires Python 3.10+ and external system tools like FFmpeg with libx264 and ffprobe.",
+      "Third-party assets and the Studio sound catalogue carry their own separate licensing terms requiring individual credit verification."
+    ],
+    "sources": [
+      {
+        "label": "Repository README",
+        "url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md"
+      },
+      {
+        "label": "Repository Home",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"FFmpeg (with libx264 and ffprobe)\" from technologies: not found in README or metadata."
+  ]
+}

@@ -1,53 +1,59 @@
 {
   "fullName": "shanraisshan/claude-code-best-practice",
-  "cacheKey": "2b1bbd56eadabdf3cda363689cff0ed0",
-  "generatedAt": "2026-12-17T13:18:57.889Z",
+  "cacheKey": "2b4404d76d7fa4e368ce45a4ed046419",
+  "generatedAt": "2026-12-18T12:55:41.997Z",
   "model": "gemini-3.8-flash",
   "promptVersion": "learn-v1",
-  "readmeSha": "ea9e7d84a4461fcb9f1bfad9da6910ee3f1157a1",
+  "readmeSha": "f7a1647c7bc79435d5082253168ddf986bd3d82f",
   "origin": "live",
   "summary": {
-    "whatItDoes": "Curates a directory of concepts, commands, subagents, skills, settings, and workflows for Claude Code to transition developers from vibe coding to structured agentic engineering.",
+    "whatItDoes": "Curates reference guides, configuration examples, and documentation on Claude Code concepts, workflows, subagents, commands, MCP servers, and related tooling.",
     "intendedUsers": [
-      "Software engineers using Claude Code for agentic software development",
-      "Developers seeking configuration patterns and best practices for Claude CLI and subagents"
+      "Developers looking to adopt agentic engineering practices with Claude Code",
+      "Engineers configuring Claude Code subagents, MCP servers, and automated workflows"
     ],
     "documentedTechnologies": [
       "Claude Code",
       "HTML",
       "GitHub Actions",
       "GitLab CI/CD",
-      "Devcontainers",
       "npm",
-      "pip"
+      "pip",
+      "Devcontainers",
+      "Slack",
+      "Chrome"
     ],
     "learningOpportunities": [
-      "Structuring Claude Code project files such as CLAUDE.md, .claude/settings.json, and .mcp.json",
-      "Configuring subagents, custom commands, and modular skills within the .claude directory",
-      "Managing execution workflows, memory, sessions, permissions, and status lines in Claude Code CLI"
+      "How to structure configuration files for Claude Code subagents (`.claude/agents/`), custom commands (`.claude/commands/`), and skills (`.claude/skills/`).",
+      "Techniques for managing memory, project rules, and context using files like `CLAUDE.md`, `AGENTS.md`, and `.claude/rules/`.",
+      "Integrating Model Context Protocol (MCP) servers using `.claude/settings.json` and `.mcp.json`.",
+      "Applying CLI startup flags, session controls, and experimental modes (e.g. ultrareview, fast mode, advisor mode) in Claude Code."
     ],
     "smallExperiment": {
-      "title": "Inspect Claude configuration conventions",
+      "title": "Explore Claude Code configuration structures locally",
       "steps": [
-        "Navigate to the repository on GitHub.",
-        "Inspect the layout of the repository to identify the .claude/ directory structure referenced in the tables.",
-        "Check the documentation files under best-practice/ for recommended settings and subagent patterns."
+        "Clone the repository using git clone https://github.com/shanraisshan/claude-code-best-practice.",
+        "Browse the `.claude/` directory to inspect sample configurations for settings, commands, or agents.",
+        "Read `CLAUDE.md` and files under `best-practice/` or `implementation/` to observe recommended project instructions and rule structures."
       ]
     },
     "caveats": [
-      "The README ends abruptly and contains incomplete markdown links at the end.",
-      "Many links point to internal paths (e.g. implementation/, best-practice/) that are not detailed in the README text itself.",
-      "Does not include setup or build commands in the provided excerpt."
+      "The README appears truncated at the end.",
+      "Several listed features and commands reference beta capabilities or external tools that may change or require specific Claude Code environment configurations.",
+      "Many links within the README point to external documentation or specific markdown files that must be consulted directly for implementation details."
     ],
     "sources": [
       {
-        "label": "shanraisshan/claude-code-best-practice Repository",
+        "label": "GitHub Repository Overview",
         "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      },
+      {
+        "label": "Repository README.md",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/README.md"
       }
     ]
   },
   "validationNotes": [
-    "Removed \"Claude AI\" from technologies: not found in README or metadata.",
     "Removed \"Model Context Protocol (MCP)\" from technologies: not found in README or metadata."
   ]
 }

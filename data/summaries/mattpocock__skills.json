@@ -1,16 +1,16 @@
 {
   "fullName": "mattpocock/skills",
-  "cacheKey": "a8a61d89451d3023615fc03d79e022ef",
-  "generatedAt": "2026-12-05T15:46:24.183Z",
+  "cacheKey": "864de65428a03314a50bce5156a8f3dc",
+  "generatedAt": "2026-12-18T12:55:26.096Z",
   "model": "gemini-3.8-flash",
   "promptVersion": "learn-v1",
-  "readmeSha": "f7038f139299985eea6c3e18398dbafb379a0010",
+  "readmeSha": "ec29f5a0ef61c31fd2314f48378877b97708087a",
   "origin": "live",
   "summary": {
-    "whatItDoes": "Provides a collection of composable agent skills designed to integrate engineering discipline (such as requirements alignment, test-driven development, debugging, and architectural reviews) into AI coding workflows.",
+    "whatItDoes": "Provides a collection of composable, model-agnostic agent skills and prompt workflows designed to guide AI coding assistants through software engineering practices such as requirements alignment, domain modelling, test-driven development, debugging, architectural reviews, and task planning.",
     "intendedUsers": [
-      "Software engineers using AI coding agents",
-      "Developers seeking structured workflows for agentic coding"
+      "Software engineers using AI coding assistants",
+      "Developers working with AI agents who want structured workflows for requirements, testing, and architecture"
     ],
     "documentedTechnologies": [
       "Shell",
@@ -19,31 +19,37 @@
       "GitHub Copilot",
       "Gemini CLI",
       "VS Code",
+      "npx",
+      "Git",
       "HTML"
     ],
     "learningOpportunities": [
-      "Structuring AI agent prompts and skills into modular, user-invoked and model-invoked actions",
-      "Improving agent alignment using structured questioning techniques (grilling sessions)",
-      "Enforcing software design principles like Domain-Driven Design glossaries and TDD loops within AI-assisted coding",
-      "Configuring plugin-based skills across multiple AI agent environments (Claude Code, GitHub Copilot, Codex, Gemini CLI)"
+      "How to structure repeatable agent prompts and skills for common engineering workflows (e.g., TDD, bug diagnosis, and architectural surveys).",
+      "Methods for reducing agent verbosity and misalignment using domain glossaries and proactive questioning ('grilling').",
+      "How to install and distribute agent skills across diverse platforms such as Claude Code, Codex, GitHub Copilot, and Gemini CLI.",
+      "Patterns for splitting agent capabilities into user-invoked and model-invoked actions."
     ],
     "smallExperiment": {
-      "title": "Inspect repository skills structure",
+      "title": "Explore the Grill-With-Docs skill definition",
       "steps": [
-        "Clone the repository locally using git clone https://github.com/mattpocock/skills.",
-        "Browse the skills/engineering and skills/productivity directories to examine the markdown definitions (e.g. SKILL.md).",
-        "Read skills/engineering/tdd/SKILL.md and skills/productivity/grill-me/SKILL.md to understand how prompts guide agent behaviour."
+        "Clone or view the repository at https://github.com/mattpocock/skills.",
+        "Navigate to the skills/engineering/grill-with-docs/ directory.",
+        "Open SKILL.md in a text editor.",
+        "Read how the prompt instructs the agent to ask clarifying questions and update glossary or ADR documentation."
       ]
     },
     "caveats": [
-      "The README excerpt cuts off mid-sentence under the prototype skill description, leaving model-invoked skills partially documented.",
-      "Specific setup commands and configurations vary across different agent platforms.",
-      "The repository relies on agent-specific plugin managers or npx tools to load and run skills."
+      "Portions of the skills documentation in the README cut off abruptly near the end of the text.",
+      "Some installation workflows require specific third-party agent tools (e.g., Claude Code, Codex, or Gemini CLI) that must be installed separately."
     ],
     "sources": [
       {
-        "label": "mattpocock/skills GitHub Repository",
+        "label": "Repository on GitHub",
         "url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "label": "README.md",
+        "url": "https://github.com/mattpocock/skills/blob/main/README.md"
       }
     ]
   },
