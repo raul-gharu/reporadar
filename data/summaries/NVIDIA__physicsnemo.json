@@ -1,0 +1,58 @@
+{
+  "fullName": "NVIDIA/physicsnemo",
+  "cacheKey": "8657bc6b895fc418caadd7471211794b",
+  "generatedAt": "2026-12-19T17:23:27.313Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "8d54c23ffc4b11ba3230123b80c8f34939cff21e",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "PhysicsNeMo is an open-source PyTorch framework designed for scientific machine learning (SciML), physics ML, and engineering AI. It supplies reusable PyTorch-native components, model architectures (such as FNO, MeshGraphNet, and GraphCast), and end-to-end training recipes across domains like computational fluid dynamics, weather forecasting, structural mechanics, geophysics, and generative inverse physics.",
+    "intendedUsers": [
+      "Machine learning researchers developing physics-AI and scientific models",
+      "Engineers and scientific computing practitioners working on PDE surrogates, CFD, and structural dynamics",
+      "Weather and climate modelling specialists"
+    ],
+    "documentedTechnologies": [
+      "Python",
+      "PyTorch",
+      "DistributedDataParallel (DDP)",
+      "Fully Sharded Data Parallel 2 (FSDP2)",
+      "Pip"
+    ],
+    "learningOpportunities": [
+      "How to represent scientific domain data such as regular grids, meshes, point clouds, and graphs as inputs to PyTorch models",
+      "Implementing and training neural operators and surrogates (e.g., FNO, Transolver, GeoTransolver, MeshGraphNet)",
+      "Scaling single high-resolution samples across multiple GPUs using domain parallelism with ShardTensor alongside DDP or FSDP2",
+      "Applying generative diffusion models to physical domains such as regional weather forecasting and topology optimization"
+    ],
+    "smallExperiment": {
+      "title": "Inspect PhysicsNeMo installation and module structure in a virtual environment",
+      "steps": [
+        "Create and activate an isolated Python virtual environment.",
+        "Install the basic PhysicsNeMo package using pip (e.g., pip install nvidia-physicsnemo).",
+        "Run python -c \"import physicsnemo; print(dir(physicsnemo))\" to verify module imports and inspect available top-level modules.",
+        "Instantiate a basic model architecture (such as an FNO layer or model) from physicsnemo.models in Python to verify it acts as a standard torch.nn.Module."
+      ]
+    },
+    "caveats": [
+      "Hardware-accelerated features and specific builds depend on compatible NVIDIA GPUs and CUDA versions (such as CUDA 12 or 13).",
+      "Certain model implementations, such as AeroJEPA, are explicitly flagged as experimental and subject to API changes.",
+      "The README cuts off at the end of the Mermaid diagram section, so full contents of foundations are partially truncated in the provided text."
+    ],
+    "sources": [
+      {
+        "label": "PhysicsNeMo GitHub Repository",
+        "url": "https://github.com/NVIDIA/physicsnemo"
+      },
+      {
+        "label": "PhysicsNeMo README.md",
+        "url": "https://github.com/NVIDIA/physicsnemo/blob/main/README.md"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"CUDA (CUDA 12, CUDA 13)\" from technologies: not found in README or metadata.",
+    "Removed \"NVIDIA Warp\" from technologies: not found in README or metadata."
+  ]
+}
