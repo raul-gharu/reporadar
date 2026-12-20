@@ -1,0 +1,64 @@
+{
+  "fullName": "sickn33/agentic-awesome-skills",
+  "cacheKey": "a748177a988b7d5cdddcc113c0448b10",
+  "generatedAt": "2026-12-20T17:33:37.414Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "86c92e2ecf809448850585914eb3ec3e518d9c52",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Provides an extensive library of over 3,800 installable AI agent skills defined in `SKILL.md` files, alongside AAS Core tools for catalog discovery, validation, stack planning, and installation across multiple AI coding agents.",
+    "intendedUsers": [
+      "Software engineers using AI coding assistants",
+      "Frontend, mobile, and full-stack web developers",
+      "DevOps, QA, and security engineers",
+      "Data analysts and data platform engineers",
+      "AI researchers studying agent skills and workflows"
+    ],
+    "documentedTechnologies": [
+      "Python",
+      "GitHub CLI",
+      "Codex",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "Antigravity",
+      "Kiro",
+      "OpenCode"
+    ],
+    "learningOpportunities": [
+      "Structuring standardized, repeatable prompt instructions and procedures as AI skills in `SKILL.md` files",
+      "Designing agent-first discovery, validation, and planning architectures using tools like `compose_stack` and manifest files (`aas-stack.json`)",
+      "Integrating AI skill distribution and pinning using GitHub CLI extensions (`gh skill`)"
+    ],
+    "smallExperiment": {
+      "title": "Preview a Skill Using GitHub CLI",
+      "steps": [
+        "Ensure GitHub CLI (`gh`) and the `gh skill` extension are installed locally.",
+        "Run `gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v22.9.0` in your terminal.",
+        "Inspect the returned skill instructions and metadata without applying changes to your agent setup."
+      ]
+    },
+    "caveats": [
+      "npm publication for `aas_core` is permanently disabled; releases must be sourced via GitHub.",
+      "Stack apply and recovery features are experimental and require an explicit opt-in.",
+      "Structural and identity validity of skills does not certify semantic fit, compatibility, or operational safety.",
+      "A maximum of 128 skills can be defined per stack manifest."
+    ],
+    "sources": [
+      {
+        "label": "GitHub Repository: sickn33/agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills"
+      },
+      {
+        "label": "Official Website: Agentic Awesome Skills",
+        "url": "https://aaskills.tech/"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"Node.js / JavaScript\" from technologies: not found in README or metadata.",
+    "Removed \"Model Context Protocol (MCP)\" from technologies: not found in README or metadata."
+  ]
+}

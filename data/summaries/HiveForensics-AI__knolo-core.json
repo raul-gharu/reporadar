@@ -1,0 +1,61 @@
+{
+  "fullName": "HiveForensics-AI/knolo-core",
+  "cacheKey": "7d9f3362f35bf61fd9022f8f0b4be3b0",
+  "generatedAt": "2026-12-20T17:36:47.736Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "8e9bdff148210523056ac60bb9c84564a453c48a",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Provides an open framework and runtime for AI agents to package knowledge into verifiable, portable Knowledge Images, pin them via digests, and mount them locally to deterministically evaluate and prove evidence usage without calling models or running vector databases.",
+    "intendedUsers": [
+      "AI agent developers",
+      "Knowledge engineers building deterministic retrieval layers",
+      "Systems developers building verifiable AI infrastructure"
+    ],
+    "documentedTechnologies": [
+      "JavaScript",
+      "TypeScript",
+      "Rust",
+      "Python",
+      "CBOR",
+      "SHA-256",
+      "EQL"
+    ],
+    "learningOpportunities": [
+      "How to build deterministic byte artifacts using domain-separated SHA-256 digests and deterministic CBOR encoding",
+      "Implementing verifiable knowledge layers with dual superblocks, recovery handling, and fail-closed validation",
+      "Techniques for minimum evidence retrieval and replayable evidence verification using KAR (Knowledge Applicability/Evidence Retrieval)",
+      "Decoupling model execution and inference from evidence packaging, verification, and audit receipts"
+    ],
+    "smallExperiment": {
+      "title": "Explore KAR verification API in a local Node.js environment",
+      "steps": [
+        "Initialise a safe test directory and install the core package: npm install @knolo/core",
+        "Create a basic script importing the KAR verification utilities: import { createKarSession, evaluateKar, verifyKar } from '@knolo/core/kar';",
+        "Examine the exported functions and typescript definitions to understand the required session inputs and return types",
+        "Run the script with Node.js to verify module exports without requiring network or elevated permissions"
+      ]
+    },
+    "caveats": [
+      "Verification or a 'SATISFIED' status only confirms evidence requirements were met and does not mean an underlying claim is true.",
+      "Knolo does not run agent execution or model inference; the host environment is responsible for models and networking.",
+      "Python and Rust packages have partial feature parity compared to TypeScript (e.g. they do not implement Cortex or composition).",
+      "Bundled Domain Packs (contracts, policy, operations) are marked as 'review-required' and need human review before treating as validated semantics."
+    ],
+    "sources": [
+      {
+        "label": "HiveForensics-AI/knolo-core GitHub Repository",
+        "url": "https://github.com/HiveForensics-AI/knolo-core"
+      },
+      {
+        "label": "Knolo Core README",
+        "url": "https://github.com/HiveForensics-AI/knolo-core/blob/main/README.md"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"Model Context Protocol (MCP)\" from technologies: not found in README or metadata.",
+    "Removed \"Internet Computer (ICP)\" from technologies: not found in README or metadata."
+  ]
+}
