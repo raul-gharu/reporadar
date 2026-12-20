@@ -1,0 +1,60 @@
+{
+  "fullName": "google/GNM",
+  "cacheKey": "b59b6247a88eee65a57827e0cb895726",
+  "generatedAt": "2026-12-20T12:33:24.706Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "03b2c62f858ac9bbce3a1575070ce699d0b9289a",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "GNM provides an open-source ecosystem of 3D parametric human models and perceptual inference tools. It includes GNM Head, a high-fidelity 3D morphable model of human head geometry with controllable internal anatomy (eyeballs, teeth, and tongue) across multiple machine learning backends, and GNM Prediction, a suite that reconstructs 3D head meshes from RGB images and monocular video.",
+    "intendedUsers": [
+      "Computer vision researchers",
+      "Computer graphics developers",
+      "Generative AI engineers working on digital humans"
+    ],
+    "documentedTechnologies": [
+      "Python",
+      "NumPy",
+      "JAX",
+      "PyTorch",
+      "TensorFlow",
+      "Mitsuba",
+      "Dr.Jit",
+      "LLVM",
+      "ffmpeg",
+      "mediapy",
+      "kagglehub"
+    ],
+    "learningOpportunities": [
+      "Understanding how parametric 3D morphable models disentangle identity, facial expressions, and head pose.",
+      "Learning how multi-framework backends (NumPy, JAX, PyTorch, TensorFlow) can be supported within a single 3D anthropometric library.",
+      "Studying monocular inference and optimization pipelines to convert 2D video or images into 3D head meshes."
+    ],
+    "smallExperiment": {
+      "title": "Verify environment setup and inspect package configuration",
+      "steps": [
+        "Create and activate a clean Python 3.12 virtual environment using venv or mamba.",
+        "Clone the repository using git clone https://github.com/google/GNM and navigate into the root directory.",
+        "Examine pyproject.toml to review dependencies, backend options, and packaging structure.",
+        "Optionally install development dependencies using pip install -e . and verify importability of the gnm package in Python without launching GPU/LLVM render pipelines."
+      ]
+    },
+    "caveats": [
+      "Requires Python 3.12 or newer.",
+      "Rendering visualisations with Mitsuba depends on external system installations of LLVM and optionally ffmpeg for video I/O.",
+      "Downloading certain checkpoints via Kaggle requires kagglehub and external credentials/network access."
+    ],
+    "sources": [
+      {
+        "label": "GNM Repository",
+        "url": "https://github.com/google/GNM"
+      },
+      {
+        "label": "GNM Project Webpage",
+        "url": "https://google.github.io/GNM/"
+      }
+    ]
+  },
+  "validationNotes": []
+}

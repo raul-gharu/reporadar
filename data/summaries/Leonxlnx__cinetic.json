@@ -1,57 +1,55 @@
 {
   "fullName": "Leonxlnx/cinetic",
-  "cacheKey": "7660545f53518aa215e488618ec1a105",
-  "generatedAt": "2026-12-18T12:55:35.177Z",
+  "cacheKey": "df3084afd6d2287842419c45ba5f8b4c",
+  "generatedAt": "2026-12-20T12:33:29.787Z",
   "model": "gemini-3.8-flash",
   "promptVersion": "learn-v1",
-  "readmeSha": "63f3be774152681519663a04bdcebe37d70d3090",
+  "readmeSha": "1a61ba4c23b157a970fbf8c444430a16fbc861a3",
   "origin": "live",
   "summary": {
-    "whatItDoes": "Provides a motion design and video editing skill called Cinetic Studio for coding agents, allowing agents to script, animate, cut to music, and check launch films or feature explainers from code.",
+    "whatItDoes": "Cinetic is a motion design skill and toolset for coding agents that facilitates scripting, animating artwork, cutting to music, and checking exports to create cinematic launch films and motion designs from code.",
     "intendedUsers": [
-      "Developers using coding agents such as Claude Code or Codex CLI",
-      "Motion designers and developers seeking code-driven video production"
+      "Developers building launch films, feature demos, product updates, or explainer animations",
+      "Users directing coding agents (such as Claude Code or Codex CLI) to generate motion design"
     ],
     "documentedTechnologies": [
       "TypeScript",
-      "Python",
-      "Remotion",
       "numpy",
       "scipy",
       "skia-python",
       "uharfbuzz",
-      "opencv-python-headless"
+      "opencv-python-headless",
+      "Remotion",
+      "Claude Code",
+      "Codex CLI"
     ],
     "learningOpportunities": [
-      "How to structure motion design and editing agent skills for Codex CLI and Claude Code",
-      "Techniques for rendering video and evaluating pace and cuts programmatically using Python and FFmpeg",
-      "Compositing effects, lettering, and audio alignment patterns driven by agent instructions"
+      "How to structure motion design skills and instructions for coding agents",
+      "Techniques for programmatic video editing, pacing review, and compositing effects",
+      "Integrating rendering pipelines with Python libraries like skia-python, uharfbuzz, and FFmpeg",
+      "Evaluating video generation, lettering baselines, and audio matching through automated scripts"
     ],
     "smallExperiment": {
-      "title": "Inspect fx_preview and tempo scripts",
+      "title": "Inspect the Cinetic Studio skill files and preview scripts",
       "steps": [
-        "Clone the repository Leonxlnx/cinetic locally",
-        "Read skills/cinetic-studio/scripts/fx_preview.py to observe how the silent test and contact sheet are generated",
-        "Inspect skills/cinetic-studio/scripts/tempo.py to understand how pacing analysis is computed",
-        "Examine skills/cinetic-studio/SKILL.md to review the prompt and tool definitions exposed to coding agents"
+        "Clone the repository: git clone https://github.com/Leonxlnx/cinetic",
+        "Navigate to the cloned directory and inspect skills/cinetic-studio/SKILL.md to see how the agent skill is defined",
+        "Inspect skills/cinetic-studio/scripts/fx_preview.py to understand how effects and contact sheets are generated programmatically"
       ]
     },
     "caveats": [
-      "Rendering locally requires Python 3.10+ and external system tools like FFmpeg with libx264 and ffprobe.",
-      "Third-party assets and the Studio sound catalogue carry their own separate licensing terms requiring individual credit verification."
+      "Rendering locally requires Python 3.10+ along with FFmpeg (configured with libx264 and ffprobe) and several Python packages.",
+      "Third-party sound catalogue recordings have separate licensing terms that require checking and proper crediting."
     ],
     "sources": [
       {
-        "label": "Repository README",
-        "url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md"
-      },
-      {
-        "label": "Repository Home",
+        "label": "GitHub Repository Leonxlnx/cinetic",
         "url": "https://github.com/Leonxlnx/cinetic"
       }
     ]
   },
   "validationNotes": [
+    "Removed \"Python (3.10+)\" from technologies: not found in README or metadata.",
     "Removed \"FFmpeg (with libx264 and ffprobe)\" from technologies: not found in README or metadata."
   ]
 }
