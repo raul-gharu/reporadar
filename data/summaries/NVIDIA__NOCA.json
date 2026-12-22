@@ -1,0 +1,59 @@
+{
+  "fullName": "NVIDIA/NOCA",
+  "cacheKey": "8870cebd0dc10380d89590dc6a24ff95",
+  "generatedAt": "2026-12-22T19:39:26.982Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "f6356a4eb498487c78a91bd8b96bd8d78aa1f36a",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "NVIDIA Open Computer Agent (NOCA) provides an experimental agent and CLI toolkit to automate and evaluate computer-use workflows across desktop applications, web browsers, and terminals on isolated target virtual machines.",
+    "intendedUsers": [
+      "AI researchers studying computer-use agents",
+      "Developers evaluating agent planning, tool use, and safety sandboxing"
+    ],
+    "documentedTechnologies": [
+      "Python",
+      "Go",
+      "Pydantic AI",
+      "NVIDIA OpenShell",
+      "Multipass",
+      "SSH",
+      "HTTPS",
+      "noVNC"
+    ],
+    "learningOpportunities": [
+      "Architecting isolated execution environments separating agent sandboxes (OpenShell) from target execution machines (VMs) over HTTPS services",
+      "Structuring multi-role AI agents (planner, executor, assessor) using Pydantic AI",
+      "Designing credential management and routing systems to keep provider credentials out of agent sandboxes",
+      "Integrating tool approval loops, input prompts, and audit logging into autonomous agent execution"
+    ],
+    "smallExperiment": {
+      "title": "Inspect the NOCA Repository Structure and Agent Architecture",
+      "steps": [
+        "Clone the repository using 'git clone https://github.com/NVIDIA/NOCA'.",
+        "Navigate to the cloned directory and inspect the 'agent/' folder to review the Pydantic AI-based agent implementation.",
+        "Review the architectural documentation under 'docs/architecture.md' and 'agent/docs/architecture.md' to understand the sandbox and VM interaction protocol."
+      ]
+    },
+    "caveats": [
+      "Requires virtualization software (such as Multipass) or remote target machines via SSH to run full VM tasks.",
+      "No pre-trained model weights are bundled; access to external OpenAI-compatible endpoints is required.",
+      "External trace datasets (e.g. Hugging Face benchmark traces) may have restricted access."
+    ],
+    "sources": [
+      {
+        "label": "GitHub Repository README",
+        "url": "https://github.com/NVIDIA/NOCA/blob/main/README.md"
+      },
+      {
+        "label": "NVIDIA NOCA Overview Documentation",
+        "url": "https://docs.nvidia.com/noca/docs/overview"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"Model Context Protocol (MCP)\" from technologies: not found in README or metadata.",
+    "Removed \"Docker / Container Images (ghcr.io/nvidia/noca)\" from technologies: not found in README or metadata."
+  ]
+}

@@ -1,17 +1,17 @@
 {
   "fullName": "google/GNM",
-  "cacheKey": "b59b6247a88eee65a57827e0cb895726",
-  "generatedAt": "2026-12-20T12:33:24.706Z",
+  "cacheKey": "175486c5668f0bf47059577841c7a836",
+  "generatedAt": "2026-12-22T19:39:32.401Z",
   "model": "gemini-3.8-flash",
   "promptVersion": "learn-v1",
-  "readmeSha": "03b2c62f858ac9bbce3a1575070ce699d0b9289a",
+  "readmeSha": "3ca96db0b31f819d49d0e70bddfb53f72d02b50c",
   "origin": "live",
   "summary": {
-    "whatItDoes": "GNM provides an open-source ecosystem of 3D parametric human models and perceptual inference tools. It includes GNM Head, a high-fidelity 3D morphable model of human head geometry with controllable internal anatomy (eyeballs, teeth, and tongue) across multiple machine learning backends, and GNM Prediction, a suite that reconstructs 3D head meshes from RGB images and monocular video.",
+    "whatItDoes": "Provides an open-source ecosystem of 3D parametric human shape models and perception tools. It includes GNM Head (a high-fidelity statistical 3D head and face model with controllable skin, eyes, teeth, and tongue), a preview of GNM Body (a unified full-body, head, and hands model), and GNM Head Prediction for monocular image and video inference and fitting.",
     "intendedUsers": [
       "Computer vision researchers",
-      "Computer graphics developers",
-      "Generative AI engineers working on digital humans"
+      "Computer graphics engineers",
+      "Generative AI developers working with digital humans and 3D avatars"
     ],
     "documentedTechnologies": [
       "Python",
@@ -27,28 +27,29 @@
       "kagglehub"
     ],
     "learningOpportunities": [
-      "Understanding how parametric 3D morphable models disentangle identity, facial expressions, and head pose.",
-      "Learning how multi-framework backends (NumPy, JAX, PyTorch, TensorFlow) can be supported within a single 3D anthropometric library.",
-      "Studying monocular inference and optimization pipelines to convert 2D video or images into 3D head meshes."
+      "Understanding the structure and implementation of 3D Morphable Models (3DMMs) for human heads and bodies.",
+      "Designing parametric model libraries with multi-framework backend support across NumPy, JAX, PyTorch, and TensorFlow.",
+      "Integrating differentiable and CPU/GPU mesh rendering pipelines using Mitsuba and Dr.Jit.",
+      "Building monocular computer vision inference pipelines to convert 2D video/images into 3D meshes."
     ],
     "smallExperiment": {
-      "title": "Verify environment setup and inspect package configuration",
+      "title": "Explore the GNM Project Webpage and Documentation",
       "steps": [
-        "Create and activate a clean Python 3.12 virtual environment using venv or mamba.",
-        "Clone the repository using git clone https://github.com/google/GNM and navigate into the root directory.",
-        "Examine pyproject.toml to review dependencies, backend options, and packaging structure.",
-        "Optionally install development dependencies using pip install -e . and verify importability of the gnm package in Python without launching GPU/LLVM render pipelines."
+        "Open https://google.github.io/GNM/ in a web browser.",
+        "Inspect the documented visual previews, features, and project demos for GNM Head and GNM Body.",
+        "Review the package directory structure in the repository at https://github.com/google/GNM."
       ]
     },
     "caveats": [
       "Requires Python 3.12 or newer.",
-      "Rendering visualisations with Mitsuba depends on external system installations of LLVM and optionally ffmpeg for video I/O.",
-      "Downloading certain checkpoints via Kaggle requires kagglehub and external credentials/network access."
+      "Has external runtime dependencies, notably LLVM for Mitsuba's Dr.Jit CPU rendering backend and ffmpeg for video handling.",
+      "GNM Body is currently offered as a preview release.",
+      "Pretrained checkpoints or Kaggle remote loading require additional optional tooling like kagglehub."
     ],
     "sources": [
       {
-        "label": "GNM Repository",
-        "url": "https://github.com/google/GNM"
+        "label": "Repository README",
+        "url": "https://github.com/google/GNM/blob/main/README.md"
       },
       {
         "label": "GNM Project Webpage",
