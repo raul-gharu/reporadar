@@ -1,0 +1,59 @@
+{
+  "fullName": "google-gemini/demolab",
+  "cacheKey": "c750218d810f1e38d7ed778a2bea7f02",
+  "generatedAt": "2026-12-24T19:16:40.792Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "a511db61087e333570faa1ae0a7dfa55ae1ebd89",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Provides a library of reusable agent skills, prompts, and guidance created by the Gemini team to assist coding agents in tasks such as multi-agent deep research, front-end design, parallax storytelling websites, and visual research diagrams.",
+    "intendedUsers": [
+      "Developers using AI coding agents",
+      "Front-end developers building interactive Gemini demos",
+      "Researchers orchestrating multi-agent synthesis workflows"
+    ],
+    "documentedTechnologies": [
+      "JavaScript",
+      "Node.js",
+      "sharp",
+      "Playwright",
+      "HTML",
+      "SVG",
+      "Mermaid",
+      "Gemini 4 models",
+      "Gemini Nano Banana 3"
+    ],
+    "learningOpportunities": [
+      "How to structure reusable agent skills to direct AI coding assistants without inflating prompt sizes",
+      "Patterns for multi-agent workflows, including spawning subagents for source verification and cited reporting",
+      "Design and QA guidelines for scroll-driven 2.5D parallax websites using transparency pipelines and Playwright contrast testing",
+      "Approaches for generating native HTML and SVG visuals alongside deep research outputs"
+    ],
+    "smallExperiment": {
+      "title": "Inspect skill configurations and prompts locally",
+      "steps": [
+        "Clone the repository using git clone https://github.com/google-gemini/demolab.",
+        "Navigate to the skills directory.",
+        "Inspect the markdown and instruction files in deep-research or gemini-frontend-design to examine the prompting structures and workflow rules.",
+        "Optionally try installing a skill into a supported tool environment using npx skills add google-gemini/demolab --skill gemini-frontend-design."
+      ]
+    },
+    "caveats": [
+      "This is not an officially supported Google product and is ineligible for the Google Open Source Software Vulnerability Rewards Program.",
+      "Specific dependencies, implementations, or code logic inside individual skill folders are not detailed in the main README.",
+      "Relies on external CLI tools or coding assistants (such as Vercel skills CLI, Context7, Claude Code, Cursor, or OpenAI Codex) to consume the skills."
+    ],
+    "sources": [
+      {
+        "label": "demolab Repository on GitHub",
+        "url": "https://github.com/google-gemini/demolab"
+      },
+      {
+        "label": "demolab README.md",
+        "url": "https://github.com/google-gemini/demolab/blob/main/README.md"
+      }
+    ]
+  },
+  "validationNotes": []
+}
