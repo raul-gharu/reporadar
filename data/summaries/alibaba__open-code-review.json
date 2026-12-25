@@ -1,0 +1,58 @@
+{
+  "fullName": "alibaba/open-code-review",
+  "cacheKey": "5d264a139140db22ac4ba23d69233273",
+  "generatedAt": "2026-12-25T19:07:19.285Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "522abc9aa30591ede1d286435c8bd7fd5d3b0d74",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Open Code Review is an AI-assisted code review CLI tool combining deterministic pipelines with an LLM agent to inspect Git diffs or scan full files. It applies line-level review comments, smart file bundling, fine-grained rule matching, and comment positioning/reflection across codebases.",
+    "intendedUsers": [
+      "Software engineers seeking automated, line-level code reviews",
+      "Teams integrating code review checks into local workflows or CI pipelines",
+      "Users of AI coding agents who want guided review pipelines or delegation modes"
+    ],
+    "documentedTechnologies": [
+      "Go",
+      "Agent Skills"
+    ],
+    "learningOpportunities": [
+      "Study the hybrid architecture combining deterministic hard constraints (file selection, bundling, rule matching) with dynamic LLM agent tool calling",
+      "Learn how divide-and-conquer sub-agents are structured for large changesets with isolated context and concurrency",
+      "Examine implementation techniques for mitigating LLM position drift and incomplete diff coverage via external reflection modules",
+      "Understand the dual operating models: native mode (direct LLM provider calls) versus delegation mode (providing guardrails and rules to an external host agent)"
+    ],
+    "smallExperiment": {
+      "title": "Preview review candidates using delegation mode",
+      "steps": [
+        "Ensure Git (>= 2.41) and Node.js are installed.",
+        "Install the CLI globally in a testing environment: npm install -g @alibaba-group/open-code-review",
+        "Navigate to a local Git repository containing uncommitted changes or recent commits.",
+        "Run 'ocr delegate preview' to inspect the deterministic file selection and review candidate list without configuring an external LLM endpoint."
+      ]
+    },
+    "caveats": [
+      "Native review mode requires an accessible model endpoint and API key, whereas delegation mode relies on the host agent's existing model setup.",
+      "The session list cache (.ocr-list-v1.cache) uses best-effort invalidation and may require manual deletion if journal files are altered in place.",
+      "Requires Git >= 2.41 for diff generation and repository operations."
+    ],
+    "sources": [
+      {
+        "label": "Open Code Review GitHub Repository",
+        "url": "https://github.com/alibaba/open-code-review"
+      },
+      {
+        "label": "Official Website",
+        "url": "https://open-codereview.ai"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"Git (>= 2.41)\" from technologies: not found in README or metadata.",
+    "Removed \"Node.js / npm / npx\" from technologies: not found in README or metadata.",
+    "Removed \"OpenAI API\" from technologies: not found in README or metadata.",
+    "Removed \"Anthropic API / Claude Sonnet 5.5\" from technologies: not found in README or metadata.",
+    "Removed \"MCP (Model Context Protocol)\" from technologies: not found in README or metadata."
+  ]
+}
