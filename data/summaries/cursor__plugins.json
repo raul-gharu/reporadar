@@ -1,0 +1,54 @@
+{
+  "fullName": "cursor/plugins",
+  "cacheKey": "9ea7a09620036cf8ff29d26930929dd4",
+  "generatedAt": "2026-12-30T19:55:19.391Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "f42d32412ff45e295fded220ec373668f200100f",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Provides the Cursor plugin specification and a collection of official and third-party Cursor plugins for various developer tools, frameworks, and SaaS products. Each plugin lives in a standalone directory with its own `.cursor-plugin/plugin.json` manifest.",
+    "intendedUsers": [
+      "Developers using Cursor looking to extend their editor with workflows and integrations",
+      "Plugin authors building custom tools and integrations for Cursor"
+    ],
+    "documentedTechnologies": [
+      "TypeScript",
+      "JSON",
+      "Cursor Origin API",
+      "Cursor SDK",
+      "Playwright"
+    ],
+    "learningOpportunities": [
+      "Explore the structure and configuration required for Cursor plugins via the `.cursor-plugin/plugin.json` manifest.",
+      "Examine patterns for integrating third-party SaaS APIs and developer tools into Cursor plugins.",
+      "Learn conventions used for building agent workflows, CLI wrappers, and prompt-driven plugins."
+    ],
+    "smallExperiment": {
+      "title": "Inspect a Cursor plugin manifest structure",
+      "steps": [
+        "Visit the repository on GitHub.",
+        "Navigate to an individual plugin directory (such as 'teaching/' or 'create-plugin/').",
+        "Open the '.cursor-plugin/plugin.json' manifest file to inspect its required fields and metadata structure."
+      ]
+    },
+    "caveats": [
+      "The README cuts off at the end of the plugins table, leaving the last entry incomplete.",
+      "Detailed specification documentation or schema rules for '.cursor-plugin/plugin.json' are not explicitly explained in the main README.",
+      "Installation instructions, testing steps, and execution guidelines are not documented in the provided README."
+    ],
+    "sources": [
+      {
+        "label": "Repository on GitHub",
+        "url": "https://github.com/cursor/plugins"
+      },
+      {
+        "label": "README.md",
+        "url": "https://github.com/cursor/plugins/blob/main/README.md"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"GA4 (Google Analytics)\" from technologies: not found in README or metadata."
+  ]
+}
