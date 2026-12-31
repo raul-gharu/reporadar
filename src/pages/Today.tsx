@@ -1,13 +1,18 @@
 import { useMemo, useState } from "react";
-import { Search, SlidersHorizontal, X } from "lucide-react";
+import { Gamepad2, Music, Search, SlidersHorizontal, Video, X } from "lucide-react";
 import type { Category, FeedRepo } from "../../shared/schema";
 import { useLatest } from "../lib/feed";
+import { filterToday, INTERESTS, type Interest } from "../lib/creative";
 import { CATEGORY_LABEL, CATEGORY_ORDER, dayLabel, num } from "../lib/format";
 import { useBookmarks } from "../lib/storage";
 import { RepoCard } from "../components/RepoCard";
+import { RecentMatches } from "../components/RecentMatches";
 import { NotesDialog } from "../components/NotesDialog";
 import { FeedStatus } from "../components/FeedStatus";
 import { CardSkeleton, Empty, Notice, PageHeader } from "../components/ui";
+
+const INTEREST_ICONS = { game: Gamepad2, video: Video, music: Music };
+const TECH_CATEGORIES = CATEGORY_ORDER.filter((c) => !INTERESTS.some((interest) => interest === c));
 
 type SortKey = "rank" | "starsToday" | "netStarGrowth" | "displayedDailyChange" | "totalStars";
 const SORTS: Array<{ key: SortKey; label: string }> = [
@@ -45,6 +50,7 @@ function Stat({ label, value, hint }: { label: string; value: string; hint: stri
 export default function Today() {
   const feed = useLatest();
   const bm = useBookmarks();
+  const [interest, setInterest] = useState<Interest | null>(null);
   const [cats, setCats] = useState<Category[]>([]);
   const [lang, setLang] = useState("all");
   const [sort, setSort] = useState<SortKey>("rank");
@@ -55,23 +61,13 @@ export default function Today() {
 
   const data = feed.status === "ready" ? feed.data : null;
   const languages = useMemo(() => [...new Set((data?.repos ?? []).map((r) => r.language).filter(Boolean) as string[])].sort(), [data]);
-  const presentCats = useMemo(() => CATEGORY_ORDER.filter((c) => data?.repos.some((r) => r.categories.includes(c))), [data]);
+  const presentCats = useMemo(() => TECH_CATEGORIES.filter((c) => data?.repos.some((r) => r.categories.includes(c))), [data]);
 
-  const shown = useMemo(() => {
-    if (!data) return [];
-    const needle = q.trim().toLowerCase();
-    return sortRepos(
-      data.repos.filter(
-        (r) =>
-          (cats.length === 0 || r.categories.some((c) => cats.includes(c))) &&
-          (lang === "all" || r.language === lang) &&
-          (!onlyNew || r.comparison?.appearance === "new") &&
-          (!onlyRule || r.digestPick) &&
-          (!needle || r.fullName.toLowerCase().includes(needle) || (r.description ?? "").toLowerCase().includes(needle)),
-      ),
-      sort,
-    );
-  }, [data, cats, lang, sort, onlyNew, onlyRule, q]);
+  const { matches, filtersOn, recentInterest } = useMemo(
+    () => filterToday(data?.repos ?? [], { interest, cats, lang, onlyNew, onlyRule, q }),
+    [data, interest, cats, lang, onlyNew, onlyRule, q],
+  );
+  const shown = useMemo(() => sortRepos(matches, sort), [matches, sort]);
 
   if (feed.status === "loading")
     return (
@@ -91,7 +87,7 @@ export default function Today() {
   const newCount = cmp?.previous ? data.repos.filter((r) => r.comparison?.appearance === "new").length : null;
   const returning = cmp?.previous ? data.repos.filter((r) => r.comparison?.appearance === "returning").length : null;
   const ruleCount = data.repos.filter((r) => r.digestPick).length;
-  const filtersOn = cats.length > 0 || lang !== "all" || onlyNew || onlyRule || q !== "";
+  const clearCategories = () => { setInterest(null); setCats([]); };
   const toggleCat = (c: Category) => setCats((cur) => (cur.includes(c) ? cur.filter((x) => x !== c) : [...cur, c]));
 
   return (
@@ -110,14 +106,32 @@ export default function Today() {
       </div>
 
       <section aria-label="Filters" className="mt-6 space-y-3">
-        <div className="flex flex-wrap items-center gap-2">
-          <SlidersHorizontal className="mr-1 h-4 w-4 text-faint" aria-hidden />
-          <button className="chip" aria-pressed={cats.length === 0} onClick={() => setCats([])} data-testid="chip-category-all">All</button>
-          {presentCats.map((c) => (
-            <button key={c} className="chip" aria-pressed={cats.includes(c)} onClick={() => toggleCat(c)} data-testid={`chip-category-${c}`}>
-              {CATEGORY_LABEL[c]}
-            </button>
-          ))}
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <div role="group" aria-label="Interests in the latest snapshot" className="grid grid-cols-2 gap-1.5 min-[360px]:flex min-[360px]:flex-wrap sm:gap-2">
+            <button className="chip justify-center" aria-pressed={!interest && cats.length === 0} onClick={clearCategories} data-testid="chip-category-all">All</button>
+            {INTERESTS.map((c) => {
+              const Icon = INTEREST_ICONS[c];
+              const count = data.repos.filter((r) => r.categories.includes(c)).length;
+              return (
+                <button key={c} className="chip justify-center gap-1 px-2 sm:gap-1.5 sm:px-3" aria-pressed={interest === c}
+                  onClick={() => setInterest(interest === c ? null : c)} data-testid={`chip-category-${c}`}>
+                  <Icon className="h-3.5 w-3.5" aria-hidden />
+                  {CATEGORY_LABEL[c]}
+                  <span className="font-mono text-[12px] tabular">{num(count)}<span className="sr-only"> in the latest snapshot</span></span>
+                </button>
+              );
+            })}
+          </div>
+          {presentCats.length > 0 && (
+            <div role="group" aria-label="Narrow by category" className="flex flex-wrap items-center gap-2">
+              <SlidersHorizontal className="mr-1 h-4 w-4 text-faint" aria-hidden />
+              {presentCats.map((c) => (
+                <button key={c} className="chip" aria-pressed={cats.includes(c)} onClick={() => toggleCat(c)} data-testid={`chip-category-${c}`}>
+                  {CATEGORY_LABEL[c]}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <label className="relative min-w-[180px] flex-1 sm:max-w-[260px]">
@@ -141,7 +155,7 @@ export default function Today() {
           <button className="chip" aria-pressed={onlyNew} onClick={() => setOnlyNew((v) => !v)} disabled={newCount == null} data-testid="toggle-new">New to list</button>
           <button className="chip" aria-pressed={onlyRule} onClick={() => setOnlyRule((v) => !v)} data-testid="toggle-rule">Meets alert rule</button>
           {filtersOn && (
-            <button className="inline-flex items-center gap-1 px-2 text-[13px] text-muted hover:text-ink" onClick={() => { setCats([]); setLang("all"); setOnlyNew(false); setOnlyRule(false); setQ(""); }} data-testid="button-clear-filters">
+            <button className="inline-flex items-center gap-1 px-2 text-[13px] text-muted hover:text-ink" onClick={() => { clearCategories(); setLang("all"); setOnlyNew(false); setOnlyRule(false); setQ(""); }} data-testid="button-clear-filters">
               <X className="h-3.5 w-3.5" /> Clear
             </button>
           )}
@@ -153,10 +167,12 @@ export default function Today() {
         <div className="mt-4"><Notice tone="neutral" title="Bookmarks are session-only here">This browser is blocking local storage, so saved repositories will be forgotten when you close the page.</Notice></div>
       )}
 
-      <p className="mb-3 mt-6 text-[13px] text-muted" data-testid="text-result-count">
+      <p className="mb-3 mt-6 text-[13px] text-muted" role="status" data-testid="text-result-count">
         Showing {shown.length} of {data.repos.length}
       </p>
-      {shown.length === 0 ? (
+      {recentInterest ? (
+        <RecentMatches interest={recentInterest} date={data.snapshot.date} origin={data.origin} />
+      ) : shown.length === 0 ? (
         <Empty title="Nothing matches these filters">Try removing a category or language.</Empty>
       ) : (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

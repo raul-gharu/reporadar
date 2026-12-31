@@ -158,7 +158,10 @@ export type CachedSummary = z.infer<typeof CachedSummarySchema>;
 // Public feed (the ONLY data the frontend sees)
 // ---------------------------------------------------------------------------
 
-export type Category = "ai" | "devtools" | "automation" | "webdev" | "data" | "security" | "other";
+export const CategorySchema = z.enum([
+  "ai", "devtools", "automation", "webdev", "data", "security", "game", "video", "music", "other",
+]);
+export type Category = z.infer<typeof CategorySchema>;
 
 export interface FeedRepo extends TrendingRepo {
   categories: Category[];

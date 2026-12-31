@@ -5,5 +5,29 @@
   "automation": ["automation", "automate", "workflow", "workflows", "n8n", "scheduler", "cron", "bot", "bots", "scraper", "pipeline", "orchestration", "rpa", "zapier", "browser automation", "playwright", "puppeteer"],
   "webdev": ["web", "website", "react", "vue", "svelte", "nextjs", "next.js", "vite", "tailwind", "css", "html", "frontend", "front-end", "javascript", "typescript", "node", "nodejs", "deno", "bun", "http", "api", "rest", "graphql", "ui", "design system", "component", "components"],
   "data": ["database", "sql", "postgres", "sqlite", "analytics", "dataset", "datasets", "etl", "data", "vector database", "visualisation", "visualization"],
-  "security": ["security", "pentest", "exploit", "vulnerability", "cve", "malware", "reverse engineering", "osint", "privacy", "encryption", "auth"]
+  "security": ["security", "pentest", "exploit", "vulnerability", "cve", "malware", "reverse engineering", "osint", "privacy", "encryption", "auth"],
+  "game": [
+    "game", "games", "gaming", "gamedev", "gameplay", "gamepad", "videogame", "videogames", "indiegame",
+    "godot", "unity", "unity3d", "unreal engine", "ue5", "pygame", "bevy", "phaser", "phaserjs", "minecraft", "platformer",
+    "spritesheet", "sprite sheet", "sprite editor", "sprite generator", "tilemap", "pixel art", "rpg maker"
+  ],
+  "video": [
+    "video editor", "video editing", "edit video", "edit videos", "video creation", "video creator", "video maker",
+    "video production", "video restoration", "filmmaking", "obs studio", "kdenlive", "davinci resolve",
+    "create youtube shorts", "youtube shorts creation", "youtube shorts generator", "ai clipping", "auto subtitles",
+    "create videos", "make videos", "video generation", "video generator", "generate video", "generate videos",
+    "text to video", "image to video", "html to video", "video to video", "video synthesis",
+    "video rendering", "video renderer", "render video", "render videos", "motion graphics", "motion design", "remotion",
+    "video recording", "video recorder", "record videos", "screen recording", "screen recorder", "screencast",
+    "video clipping", "video clipper", "video trimming", "video trimmer", "video cutter", "clip videos",
+    "dubbing", "dub videos", "video captions", "video captioning", "auto captions", "caption editor", "caption generator",
+    "closed captions", "subtitle editor", "subtitle generator", "subtitle generation", "generate subtitles"
+  ],
+  "music": [
+    "music", "musical", "musician", "musicians", "song", "songs", "songwriting", "songwriter", "beatmaker", "beat making",
+    "dj", "rekordbox", "mixxx", "beatmatching", "lyrics", "stem separation", "audio plugin", "audio plugins", "ableton",
+    "midi", "daw", "digital audio workstation", "step sequencer", "synth", "synthesizer", "synthesiser", "drum machine",
+    "piano", "guitar", "violin", "drums", "metronome", "chords", "vst", "vst3", "lv2", "audio effects",
+    "musicxml", "musescore", "lilypond", "spotify", "soundcloud", "foobar2000"
+  ]
 }
