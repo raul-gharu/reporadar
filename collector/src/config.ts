@@ -1,11 +1,9 @@
 import path from "node:path";
 import { z } from "zod";
 import { readJson } from "./util.js";
-import type { Category } from "../../shared/schema.js";
+import { CategorySchema, type Category } from "../../shared/schema.js";
 
 export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "../..");
-
-const CategoryEnum = z.enum(["ai", "devtools", "automation", "webdev", "data", "security", "other"]);
 
 export const CollectorConfigSchema = z.object({
   trendingUrl: z.string().url(),
@@ -34,7 +32,7 @@ export const NotificationConfigSchema = z.object({
   enabled: z.boolean(),
   channel: z.literal("telegram"),
   rule: z.object({
-    categories: z.array(CategoryEnum).min(1),
+    categories: z.array(CategorySchema).min(1),
     minDisplayedStarsToday: z.number().int().nonnegative(),
     cooldownDays: z.number().int().nonnegative(),
     maxPerDigest: z.number().int().positive().max(10),

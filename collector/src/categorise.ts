@@ -18,10 +18,21 @@ export function categorise(
   ]
     .join(" ")
     .toLowerCase();
+  // Creative phrases must occur in one field, never in an owner or across topics.
+  const name = input.fullName.slice(input.fullName.lastIndexOf("/") + 1);
+  const creativeFields = [name, input.description ?? "", ...(input.topics ?? [])]
+    .map((s) => s.toLowerCase().replace(/[-_\s]+/g, " "))
+    .join("\n");
+  const fields: Partial<Record<Category, string>> = {
+    game: creativeFields.replace(/\b(?:game chang(?:ers?|ing)|unity catalog)\b/g, ""),
+    video: creativeFields,
+    music: creativeFields.replace(/\b(?:speech|voice) synth(?:esi[sz]er)?\b/g, ""),
+  };
   const out: Category[] = [];
   for (const [cat, words] of Object.entries(rules) as [Category, string[]][]) {
     if (!Array.isArray(words)) continue;
-    if (words.some((w) => new RegExp(`(^|[^a-z0-9])${escapeRe(w.toLowerCase())}([^a-z0-9]|$)`).test(haystack))) out.push(cat);
+    const text = fields[cat] ?? haystack;
+    if (words.some((w) => new RegExp(`(^|[^a-z0-9])${escapeRe(w.toLowerCase())}([^a-z0-9]|$)`).test(text))) out.push(cat);
   }
   // Language is a weak signal for web development only.
   if (!out.includes("webdev") && ["TypeScript", "JavaScript", "HTML", "CSS", "Vue", "Svelte", "Astro"].includes(input.language ?? "")) {

@@ -24,9 +24,10 @@ export const hoursSince = (iso: string, now = Date.now()) => (now - new Date(iso
 export const spanText = (h: number | null) => (h == null ? "—" : h >= 48 ? `${(h / 24).toFixed(1)} days` : `${h.toFixed(1)} h`);
 
 export const CATEGORY_LABEL: Record<Category, string> = {
-  ai: "AI", devtools: "Developer tools", automation: "Automation", webdev: "Web development", data: "Data", security: "Security", other: "Other",
+  ai: "AI", devtools: "Developer tools", automation: "Automation", webdev: "Web development", data: "Data", security: "Security",
+  game: "Game", video: "Video", music: "Music", other: "Other",
 };
-export const CATEGORY_ORDER: Category[] = ["ai", "devtools", "automation", "webdev", "data", "security", "other"];
+export const CATEGORY_ORDER = Object.keys(CATEGORY_LABEL) as Category[];
 
 /** Only http(s) links are ever rendered from feed data. */
 export function safeHref(u: string | null | undefined): string | null {
