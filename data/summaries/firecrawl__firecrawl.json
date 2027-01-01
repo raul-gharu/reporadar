@@ -1,0 +1,62 @@
+{
+  "fullName": "firecrawl/firecrawl",
+  "cacheKey": "286b0f37f0a2ae87ada7163ab4f0acde",
+  "generatedAt": "2027-01-01T20:33:17.496Z",
+  "model": "gemini-3.8-flash",
+  "promptVersion": "learn-v1",
+  "readmeSha": "1e5385867f0664cc39b3581f706380a445ae56b6",
+  "origin": "live",
+  "summary": {
+    "whatItDoes": "Provides knowledge infrastructure and tooling for AI agents to search, crawl, scrape, interact with websites, and convert web content into clean Markdown, structured JSON, or screenshots. It supports running locally, via self-hosting, or through Firecrawl Cloud with integrations like MCP servers, CLI tools, and multiple SDKs.",
+    "intendedUsers": [
+      "AI agent developers",
+      "Software engineers building web scraping or search pipelines",
+      "Developers needing clean web data for LLM workflows"
+    ],
+    "documentedTechnologies": [
+      "TypeScript",
+      "Python",
+      "JavaScript",
+      "Node.js",
+      "Go",
+      "Java",
+      "Rust",
+      "Ruby",
+      "Pydantic",
+      "cURL"
+    ],
+    "learningOpportunities": [
+      "Interfacing AI agents with web-browsing capabilities like search, crawl, batch scrape, and interactive page operations",
+      "Structuring web extraction outputs into clean Markdown or schemas using Pydantic and JSON schemas",
+      "Setting up and configuring Model Context Protocol (MCP) servers for agent tools",
+      "Designing multi-SDK architectures (TypeScript, Python, Go, Java, Rust, Ruby) connecting to a unified API"
+    ],
+    "smallExperiment": {
+      "title": "Quick keyless scrape with the CLI",
+      "steps": [
+        "Open a terminal in a modern environment with Node.js and npx installed.",
+        "Run 'npx -y firecrawl-cli@latest scrape https://firecrawl.dev' without configuring any API key.",
+        "Observe the output to inspect how the webpage is retrieved and converted into clean Markdown."
+      ]
+    },
+    "caveats": [
+      "The README ends abruptly in the middle of a table under 'More languages'.",
+      "Firecrawl Cloud features like search and Alexandria require credits or account authentication, though limited keyless usage is available per IP address per day.",
+      "Details on self-hosting setup from 'apps/api' and running Firecrawl Local are mentioned but omitted in the truncated README."
+    ],
+    "sources": [
+      {
+        "label": "Repository on GitHub",
+        "url": "https://github.com/firecrawl/firecrawl"
+      },
+      {
+        "label": "Official Website",
+        "url": "https://firecrawl.dev"
+      }
+    ]
+  },
+  "validationNotes": [
+    "Removed \"MCP (Model Context Protocol)\" from technologies: not found in README or metadata.",
+    "Removed \"npx / npm\" from technologies: not found in README or metadata."
+  ]
+}
